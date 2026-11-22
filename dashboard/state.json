@@ -1,6 +1,6 @@
 {
   "dashboard_url": "https://claude.ai/code/artifact/596d73e0-4bda-4283-979b-1a3f8f0783b6",
-  "last_checked": "2026-11-21T00:00:00Z",
+  "last_checked": "2026-11-22T00:00:00Z",
   "discovered_sources": [
     {
       "domain": "3dptek.com",
@@ -194,9 +194,24 @@
       "first_seen": "2026-11-19",
       "article_count": 1,
       "note": "英国の個人投資家向け証券会社Hargreaves Lansdownの運用するニュースサイト。上場企業のトレーディングアップデート等を速報。ベスビウス(Vesuvius、フォセコ親会社)の2026年秋季業績見通しを報道。"
+    },
+    {
+      "domain": "manufacturingdive.com",
+      "first_seen": "2026-11-22",
+      "article_count": 1,
+      "note": "製造業専門ニュースメディア(Manufacturing Dive)。国防関連自動化工場スタートアップHadrianによる老舗鋳物工場Kutztown Foundry & Machine買収(潜水艦向け鋳造部品生産拡大、3億ドル投資)を報道。"
     }
   ],
   "articles": [
+    {
+      "title": "米Hadrian、ペンシルベニア州の老舗鋳物工場Kutztown Foundry & Machineを買収 ― 潜水艦向け鋳造部品生産へ3億ドル投資、自動化工場「Factory 6」に",
+      "source": "ManufacturingDive",
+      "published_date": "2026-11-16",
+      "url": "https://www.manufacturingdive.com/news/hadrian-acquiring-kutztown-foundry-machine-f6-upgrade-expand-pennsylvania/874947/",
+      "summary": "国防関連の自動化工場スタートアップである米Hadrianは、創業160年余りの歴史を持つペンシルベニア州の鋳物工場Kutztown Foundry & Machine(Stellex Capital Management傘下のFerroWorksより)を買収したと発表した。同拠点を自動化工場「Factory 6」として再構築するため3億ドルを投じ、コロンビア級・ヴァージニア級潜水艦向け鋳造部品の生産能力を拡大する計画。アラバマ州の既存拠点(Factory 4)に続く取り組みで、米海軍の潜水艦生産ペース向上を支援する狙いがある。",
+      "category": "B",
+      "first_listed_date": "2026-11-22"
+    },
     {
       "title": "北京三帝科技(SANDY Technology)、Formnext 2026に出展 ― 粘結剤噴射(BJ/3DP)・傾斜材料金属(SLM)ソリューションを展示、海外30カ国以上への事業拡大を加速",
       "source": "三帝科技股份有限公司(SANDY Technology、公式サイト)",
