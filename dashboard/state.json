@@ -1,6 +1,6 @@
 {
   "dashboard_url": "https://claude.ai/code/artifact/596d73e0-4bda-4283-979b-1a3f8f0783b6",
-  "last_checked": "2026-11-26T00:00:00Z",
+  "last_checked": "2026-11-27T00:00:00Z",
   "discovered_sources": [
     {
       "domain": "3dptek.com",
@@ -206,9 +206,37 @@
       "first_seen": "2026-11-24",
       "article_count": 1,
       "note": "英国製造業専門メディア(The Manufacturer)。コベントリーの鋳物メーカーSarginsons Industriesによる無機系砂型中子3Dプリント技術を用いた軽量アルミサブフレーム試作品完成を報道。"
+    },
+    {
+      "domain": "miningsee.eu",
+      "first_seen": "2026-11-27",
+      "article_count": 1,
+      "note": "鉄鋼・鉱業・リフラクトリー業界専門ニュースサイト(MiningSee)。RHIマグネシタ-ベスビウス(Vesuvius、フォセコ親会社)間の買収交渉延長を報道。"
+    },
+    {
+      "domain": "news.metal.com",
+      "first_seen": "2026-11-27",
+      "article_count": 1,
+      "note": "金属産業専門ニュースサイト(Metal.com)。米ClearFlow Metalworksによるケンタッキー州における新設リサイクルアルミ鋳造工場計画を報道。"
     }
   ],
   "articles": [
+    {
+      "title": "RHIマグネシタ、ベスビウス(Vesuvius、フォセコ親会社)買収提案の交渉期限を11月30日まで再延長",
+      "source": "MiningSee",
+      "published_date": "2026-11-24",
+      "url": "https://miningsee.eu/rhi-magnesita-and-vesuvius-extend-talks-as-refractory-industry-consolidation-remains-open-2",
+      "summary": "RHIマグネシタとベスビウス(鋳造用バインダー大手フォセコの親会社)は、買収提案に関する交渉期限を11月24日から11月30日まで再延長したと発表した。独禁法対応に関する規制上の救済措置(資産売却等)については一定の進展があった一方、買収価格などの主要な商業的・財務的条件は依然未確定のままとされる。今回の発表は確定的な買収価格を示すものではなく、RHIマグネシタが最終的に正式オファーを行う保証もない。",
+      "category": "A"
+    },
+    {
+      "title": "ClearFlow Metalworks、米ケンタッキー州に新設のリサイクルアルミ鋳造工場を建設へ ― 2800万ドル投資",
+      "source": "Metal.com",
+      "published_date": "2026-11-06",
+      "url": "https://news.metal.com/newscontent/104209749-clearflow-metalworks-to-build-new-secondary-aluminum-casting-plant-in-kentucky-us",
+      "summary": "米アルミ製造会社ClearFlow Metalworksは、ケンタッキー州ローガン郡ラッセルビルのシェルトン・レーン工業団地に、再生アルミ処理・ビレット生産を手がける新工場を建設すると発表した。投資額は2800万ドルで、第一段階の年間生産能力は約10万トン、新規雇用は50人を予定している。同社にとって米国初の生産拠点となり、ケンタッキー州は最大100万ドル超の税制優遇措置を予備承認した。",
+      "category": "B"
+    },
     {
       "title": "サージンソンズ、無機系砂型中子3Dプリント技術で軽量アルミ製サブフレーム試作品を完成 ― 英PIVOTプログラムの一環",
       "source": "The Manufacturer",
