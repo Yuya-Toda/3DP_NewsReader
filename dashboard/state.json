@@ -1,11 +1,11 @@
 {
   "dashboard_url": "https://claude.ai/code/artifact/596d73e0-4bda-4283-979b-1a3f8f0783b6",
-  "last_checked": "2026-11-27T00:00:00Z",
+  "last_checked": "2026-11-28T00:00:00Z",
   "discovered_sources": [
     {
       "domain": "3dptek.com",
       "first_seen": "2026-09-28",
-      "article_count": 2,
+      "article_count": 4,
       "note": "追跡対象企業「北京三帝(三帝科技/SANDY Technology)」の公式サイト。バインダージェット方式の砂型3Dプリンターおよび金属/セラミックBJソリューションの新製品情報を継続的に発信。"
     },
     {
@@ -17,7 +17,7 @@
     {
       "domain": "10jqka.com.cn",
       "first_seen": "2026-09-23",
-      "article_count": 1,
+      "article_count": 2,
       "note": "同花順財経(アイエフインド)系列の株式・財経情報サイト。鋳造用硅砂・覆膜砂・砂型3Dプリンティング用「3Dプリント砂」メーカーの長江材料(001296)の決算説明会開催を速報。"
     },
     {
@@ -221,6 +221,33 @@
     }
   ],
   "articles": [
+    {
+      "title": "北京三帝科技(SANDY Technology)、第六届長三角鋳造業高品質創新発展大会(馬鞍山)で3DPTEK-J1200インクジェット式砂型3Dプリンターと3DP砂型鋳造ソリューションを発表",
+      "source": "三帝科技股份有限公司(SANDY Technology、公式サイト)",
+      "published_date": "2026-11-15",
+      "url": "https://www.3dptek.com/en/news/sandikeji3dpshaxingzhuzaozhulizhuzaolyusezhinengshengji",
+      "summary": "追跡対象企業の北京三帝科技(SANDY Technology)は、2026年11月15日に馬鞍山市鋳造協会主催で開催された「馬鞍山市鋳造協会二届二次会員代表大会暨第六届長三角鋳造業高品質創新発展大会」に招かれ、主題報告を行った。同社のインクジェット式砂型3Dプリンター「3DPTEK-J1200」と、装備・材料・工芸・サービスを一体化した3DP砂型鋳造の総合ソリューションを紹介し、長三角地域の鋳造業界関係者に向けて緑色化・智能化・無模化生産の実践事例を共有した。",
+      "category": "A",
+      "first_listed_date": "2026-11-28"
+    },
+    {
+      "title": "北京三帝科技(SANDY Technology)、「2026増材制造大会」(四川省瀘州市)に出展 ― 粘結剤噴射(BJ/3DP)技術の総合ソリューションを展示",
+      "source": "三帝科技股份有限公司(SANDY Technology、公式サイト)",
+      "published_date": "2026-11-27",
+      "url": "https://www.3dptek.com/news/sandikejicanzhan2026zengcaizhizaodahui",
+      "summary": "追跡対象企業の北京三帝科技(SANDY Technology)は、2026年11月25〜27日に四川省瀘州市国際会展中心で開催された「2026増材制造大会」(テーマ:「増材啓新 智造未来」)に出展し、粘結剤噴射(BJ/3DP)技術の総合ソリューションとSLM傾斜材料金属技術を展示した。同社は現在1.2m〜4m級の砂型3Dプリンター装備と、アルミ・銅・鋼・鉄・マグネシウム鋳造向け約30種の材料プロセス処方を自社開発しているとしている。",
+      "category": "A",
+      "first_listed_date": "2026-11-28"
+    },
+    {
+      "title": "峰華卓立(834914、広東峰華卓立科技)、全国中小企業株式譲渡システム(新三板)での挂牌を終止 ― 破産清算手続き継続中",
+      "source": "同花順(10jqka.com.cn)、新三板公告(申万宏源承銷保薦)",
+      "published_date": "2026-11-19",
+      "url": "https://basic.10jqka.com.cn/834914/event.html",
+      "summary": "広東峰華卓立科技股份有限公司(証券コード834914)は、2026年10月21日に全国中小企業株式譲渡システム(新三板)から挂牌(上場)終止の決定を受領し、11月5日に一時的に取引を再開した後、2026年11月19日付で正式に挂牌を終止した。同社は2026年9月、仏山市南海区人民法院により破産清算の申立てが受理され管理人が指定されており、11月に入ってからも株式の司法拍杖裁定や重大訴訟の進展公告が相次いで開示されている。追跡対象企業の資本異動・経営破綻事例として注目される。",
+      "category": "B",
+      "first_listed_date": "2026-11-28"
+    },
     {
       "title": "RHIマグネシタ、ベスビウス(Vesuvius、フォセコ親会社)買収提案の交渉期限を11月30日まで再延長",
       "source": "MiningSee",
