@@ -1,6 +1,6 @@
 {
   "dashboard_url": "https://claude.ai/code/artifact/596d73e0-4bda-4283-979b-1a3f8f0783b6",
-  "last_checked": "2026-11-29T00:00:00Z",
+  "last_checked": "2026-11-30T22:09:06Z",
   "discovered_sources": [
     {
       "domain": "3dptek.com",
@@ -218,9 +218,24 @@
       "first_seen": "2026-11-27",
       "article_count": 1,
       "note": "金属産業専門ニュースサイト(Metal.com)。米ClearFlow Metalworksによるケンタッキー州における新設リサイクルアルミ鋳造工場計画を報道。"
+    },
+    {
+      "domain": "tipranks.com",
+      "first_seen": "2026-11-30",
+      "article_count": 1,
+      "note": "金融・株式情報プラットフォーム(TipRanks)。企業の公式RNS/規制情報開示を集約。RHIマグネシタによるベスビウス(Vesuvius、フォセコ親会社)買収の正式合意を報道。"
     }
   ],
   "articles": [
+    {
+      "title": "RHIマグネシタ、ベスビウス(Vesuvius、フォセコ親会社)の買収に正式合意 ― 現金+株式で約13.8億ポンド規模、取締役会推奨・大株主Cevianも支持",
+      "source": "TipRanks(企業公式RNS開示経由)",
+      "published_date": "2026-11-30",
+      "url": "https://www.tipranks.com/news/company-announcements/rhi-magnesita-agrees-recommended-offer-for-vesuvius",
+      "summary": "RHIマグネシタは2026年11月30日、鋳造用バインダー・耐火物大手フォセコの親会社ベスビウス(Vesuvius plc)について、現金470ペンス+RHIマグネシタ新株約0.028株(ベスビウス株1株あたり)による買収で正式合意に達したと発表した。買収総額は約13.8億ポンド(ベスビウス2026年9月28日終値に対し約47%のプレミアム)で、ベスビウス取締役会はこの買収を推奨し、大株主Cevian Capital(約23%保有)も支持を表明した。同日発表されたRHIマグネシタの2026年10月までの10カ月間業績は「需要が低迷する中でも底堅い」とされ、通期は厳しい市場環境が続くとの見通しも示された。発表後、ロンドン市場でRHIマグネシタ株は11%下落、ベスビウス株は1.7%下落した。",
+      "category": "A",
+      "first_listed_date": "2026-11-30"
+    },
     {
       "title": "北京三帝科技(SANDY Technology)、第六届長三角鋳造業高品質創新発展大会(馬鞍山)で3DPTEK-J1200インクジェット式砂型3Dプリンターと3DP砂型鋳造ソリューションを発表",
       "source": "三帝科技股份有限公司(SANDY Technology、公式サイト)",
