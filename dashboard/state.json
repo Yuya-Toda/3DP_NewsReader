@@ -1,7 +1,19 @@
 {
   "dashboard_url": "https://claude.ai/code/artifact/596d73e0-4bda-4283-979b-1a3f8f0783b6",
-  "last_checked": "2026-11-30T22:09:06Z",
+  "last_checked": "2026-12-01T00:00:00Z",
   "discovered_sources": [
+    {
+      "domain": "electrive.com",
+      "first_seen": "2026-12-01",
+      "article_count": 1,
+      "note": "欧州EV産業専門ニュースサイト(ベルリン発)。自動車メーカーの電動化・生産戦略ニュースを専門的に報道。フォルクスワーゲンの大型鋳造センター計画撤回を報道。"
+    },
+    {
+      "domain": "steelorbis.com",
+      "first_seen": "2026-12-01",
+      "article_count": 1,
+      "note": "鉄鋼業界専門ニュースサイト(トルコ発)。世界の鉄鋼・製鉄業界のM&A・設備投資・生産動向を速報。メキシコDeaceroの新ミニミル初鋳造を報道。"
+    },
     {
       "domain": "3dptek.com",
       "first_seen": "2026-09-28",
@@ -227,6 +239,24 @@
     }
   ],
   "articles": [
+    {
+      "title": "フォルクスワーゲン、コスト削減のため大型鋳造センター計画「Gamechanger」を撤回",
+      "source": "electrive.com",
+      "published_date": "2026-11-12",
+      "url": "https://electrive.com/2026/11/12/vw-scraps-gamechanger-manufacturing-project-amid-cost-cutting-drive",
+      "summary": "フォルクスワーゲンは財務状況の悪化を理由に、ヴォルフスブルク本社工場で計画していた大型鋳造センター(ギガキャスティング拠点)を含む生産構想「Gamechanger」を当初計画の形では実施しないと発表した。建設コストは数億ユーロ規模、計画全体では数十億ユーロ規模とされ、労働組合は2024年の労使協定に違反するものだと反発している。次期EV(電動ゴルフ・T-Rocなど)は従来型の製造方式で生産される見通し。",
+      "category": "B",
+      "first_listed_date": "2026-12-01"
+    },
+    {
+      "title": "メキシコDeacero、ラモス・アリスペの新ミニミルで初鋳造ビレットを製造",
+      "source": "SteelOrbis",
+      "published_date": "2026-11-03",
+      "url": "https://www.steelorbis.com/steel-news/latest-news/deacero-casts-first-billet-at-new-ramos-arizpe-steel-mill-in-mexico-1487844.htm",
+      "summary": "メキシコの電炉鋼メーカーDeaceroは、コアウィラ州ラモス・アリスペに新設した6億ドル規模のミニミル(Danieli製電炉・圧延設備、年産100万トンの大型形鋼生産能力)で初の鋳造ビレット製造に成功したと報じられた。既存の第1製鋼工場の電炉を使った立ち上げ方式で、次工程のビームブランク生産に向けたコミッショニングが進んでいる。",
+      "category": "B",
+      "first_listed_date": "2026-12-01"
+    },
     {
       "title": "RHIマグネシタ、ベスビウス(Vesuvius、フォセコ親会社)の買収に正式合意 ― 現金+株式で約13.8億ポンド規模、取締役会推奨・大株主Cevianも支持",
       "source": "TipRanks(企業公式RNS開示経由)",
@@ -702,15 +732,6 @@
       "category": "B"
     },
     {
-      "title": "峰华卓立(FHZL)の実質的支配者が変更 ― 湖南恒跃智控が博深数智を通じ39.02%株式の支配権を取得",
-      "url": "https://xinsanban.eastmoney.com/Article/NoticeContent?id=AN202606041823253547",
-      "source": "東方財富網新三板(xinsanban.eastmoney.com)",
-      "published_date": "2026-06-04",
-      "summary": "砂型3Dプリンター大手で新三板上場の広東峰华卓立科技(証券コード834914)について、湖南恒跃智控有限公司が博深数智の100%株式を譲り受け、博深数智が直接保有する峰华卓立株式2190万7750株(発行済み株式の39.02%)の支配権と、追加で34.17%相当分の受託議決権を間接的に取得したことが、2026年6月付の収購報告書・法律意見書で明らかになった。買収完了後も筆頭株主(博深数智)自体に変更はないものの、実質的支配者は彭铁缆氏から、恒跃智控を通じ合計73.19%の議決権を共同支配する夏慧颖氏・左宗超氏へと交代した。譲渡人は湖南博深実業集団と彭铁缆氏で、恒跃智控は2026年6月1日の株主総会で本件を可決している。",
-      "first_seen": "2026-09-18",
-      "category": "A"
-    },
-    {
       "title": "Foseco India(Vesuvius子会社)、インド・メサナのるつぼ製造拠点をVesuvius Indiaから買収 ― 非鉄鋳造事業の強化へ",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN44A1HD:0-foseco-india-to-buy-vesuvius-india-mehsana-facility-for-432-5-million-rupees/",
       "source": "Reuters(TradingView配信)",
@@ -1072,6 +1093,7 @@
     }
   ],
   "archived_urls": [
+    "https://xinsanban.eastmoney.com/Article/NoticeContent?id=AN202606041823253547",
     "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20260514/20260513529526.pdf",
     "https://stock.stockstar.com/RB2026042900040795.shtml",
     "https://www.thomasnet.com/insights/gm-michigan-metal-casting-plant-upgrade/",
