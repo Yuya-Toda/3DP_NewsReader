@@ -1,6 +1,6 @@
 {
   "dashboard_url": "https://claude.ai/code/artifact/596d73e0-4bda-4283-979b-1a3f8f0783b6",
-  "last_checked": "2026-12-03T00:00:00Z",
+  "last_checked": "2026-12-04T00:00:00Z",
   "discovered_sources": [
     {
       "domain": "electrive.com",
@@ -168,7 +168,7 @@
     {
       "domain": "dsij.in",
       "first_seen": "2026-10-23",
-      "article_count": 1,
+      "article_count": 2,
       "note": "インドの大手金融・株式情報メディア(Dalal Street Investment Journal)。上場企業のM&A・取締役会決議等を速報。Sharvaya MetalsによるSuccess Electronics(アルミ高圧ダイカスト)買収を報道。"
     },
     {
@@ -236,9 +236,48 @@
       "first_seen": "2026-11-30",
       "article_count": 1,
       "note": "金融・株式情報プラットフォーム(TipRanks)。企業の公式RNS/規制情報開示を集約。RHIマグネシタによるベスビウス(Vesuvius、フォセコ親会社)買収の正式合意を報道。"
+    },
+    {
+      "domain": "3dprinting.com",
+      "first_seen": "2026-12-04",
+      "article_count": 1,
+      "note": "3Dプリンティング業界専門ニュースサイト。ExOneグローバル・ホールディングスによる砂型オーダープラットフォーム「CASTFAST」買収を報道。"
+    },
+    {
+      "domain": "sohu.com",
+      "first_seen": "2026-12-04",
+      "article_count": 1,
+      "note": "中国の大手ニュースポータル(搜狐)。業界専門メディア記事の転載が多い。山西省の「以铸代钢」整改問題を報道。"
     }
   ],
   "articles": [
+    {
+      "title": "ExOneグローバル・ホールディングス、3Dプリント砂型オーダープラットフォーム「CASTFAST」を買収",
+      "source": "3D Printing(3dprinting.com)",
+      "published_date": "2026-12-01",
+      "url": "https://3dprinting.com/news/exone-acquires-castfast-for-3d-printed-molds-and-finished-castings/",
+      "summary": "ExOneとvoxeljetを統合したExOneグローバル・ホールディングスが、3Dプリント砂型・中子・完成鋳物をオンライン発注できるデジタルプラットフォーム「CASTFAST」を買収した。注文はExOne自社の造形センターや既存の砂型プリンター保有顧客に振り分けられ、同社のアプリケーション・鋳造エンジニアによる2D図面からの型設計支援も提供される。",
+      "category": "A",
+      "first_listed_date": "2026-12-04"
+    },
+    {
+      "title": "RHIマグネシタ、ベスビウス(フォセコ親会社)買収に伴いインド上場子会社に強制公開買付けを発動 ― 約207億ルピー規模",
+      "source": "DSIJ(Dalal Street Investment Journal、dsij.in)",
+      "published_date": "2026-12-01",
+      "url": "https://insights.dsij.in/dsijarticledetail/rhi-magnesita-triggers-rs-207090-crore-open-offer-for-vesuvius-india-what-does-it-mean-for-minority-shareholders",
+      "summary": "11月30日に正式合意したベスビウス(フォセコの親会社)買収に伴い、RHIマグネシタはインドの証券規制に基づき上場子会社ベスビウス・インディアの株式26%を1株392.44ルピー(総額約207億ルピー)で強制公開買付けする方針を発表した。完全収到の場合RHIの保有比率は81.57%に達する見込みで、detailed public statementの公表が次の手続きとなる。",
+      "category": "A",
+      "first_listed_date": "2026-12-04"
+    },
+    {
+      "title": "山西省、「以铸代钢」(鋳造名目での製鋼転用)問題の整改検証結果を公示 ― 違規鋳造高炉を摘発、全省40基を点検",
+      "source": "中国炼铁網等(sohu.com経由の転載)",
+      "published_date": "2026-11-25",
+      "url": "https://m.sohu.com/a/1107164272_122014422",
+      "summary": "山西省工業和信息化庁は第3輪中央生態環境保護督察の整改任務について検証結果を公示した。晋城の洛凯威鋳業が許可規模(380立方メートル)を大幅に超える730立方メートルの高炉を建設し、116万トンの鉄水を違規に製鋼転用していた問題などが摘発され、全省の鋳造高炉40基を点検、5基を重点管理対象に指定するなど再発防止策を講じたとしている。",
+      "category": "B",
+      "first_listed_date": "2026-12-04"
+    },
     {
       "title": "フォルクスワーゲン、コスト削減のため大型鋳造センター計画「Gamechanger」を撤回",
       "source": "electrive.com",
