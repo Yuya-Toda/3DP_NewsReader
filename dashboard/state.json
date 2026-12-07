@@ -1,6 +1,6 @@
 {
   "dashboard_url": "https://claude.ai/code/artifact/596d73e0-4bda-4283-979b-1a3f8f0783b6",
-  "last_checked": "2026-12-06T00:00:00Z",
+  "last_checked": "2026-12-07T00:00:00Z",
   "discovered_sources": [
     {
       "domain": "electrive.com",
@@ -240,7 +240,7 @@
     {
       "domain": "3dprinting.com",
       "first_seen": "2026-12-04",
-      "article_count": 1,
+      "article_count": 2,
       "note": "3Dプリンティング業界専門ニュースサイト。ExOneグローバル・ホールディングスによる砂型オーダープラットフォーム「CASTFAST」買収を報道。"
     },
     {
@@ -251,6 +251,15 @@
     }
   ],
   "articles": [
+    {
+      "title": "米スタートアップRangeview、セコイア・キャピタル主導のシリーズAで4300万ドルを調達 ― 3Dプリント鋳型による超合金鋳造事業を拡大",
+      "source": "3D Printing(3dprinting.com)ほか複数メディア(TheNextWeb、Dealroom等)",
+      "published_date": "2026-12-02",
+      "url": "https://3dprinting.com/news/rangeview-raises-43-million-to-expand-its-3d-printed-tooling-foundry/",
+      "summary": "米カリフォルニア州エルセグンドのスタートアップRangeviewは、セコイア・キャピタル主導のシリーズAラウンドで4300万ドルを調達したと複数メディアが報じた。同社は従来のワックス原型や専用治具を使わず、セラミック鋳型を直接3Dプリントするインベストメント鋳造技術で超合金部品を製造しており、Kratos Defenseや米海軍から防衛・航空関連の受注を獲得済み。調達資金は既存のエルセグンド工場の完成と、より大規模な第2拠点の立ち上げに使われる計画で、国防・航空・AI関連の電力プロジェクト需要により既に2年分の受注で埋まっているという。",
+      "category": "B",
+      "first_listed_date": "2026-12-07"
+    },
     {
       "title": "独シュヴェービッシュ・グミュントのアルミ鋳物工場Eurotech Guss、出資者候補の撤退により閉鎖へ ― 従業員80人全員が解雇、5年で2度目の経営破綻",
       "source": "t-online.de",
