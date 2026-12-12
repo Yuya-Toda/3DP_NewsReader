@@ -1,6 +1,6 @@
 {
   "dashboard_url": "https://claude.ai/code/artifact/596d73e0-4bda-4283-979b-1a3f8f0783b6",
-  "last_checked": "2026-12-11T00:00:00Z",
+  "last_checked": "2026-12-12T00:00:00Z",
   "discovered_sources": [
     {
       "domain": "electrive.com",
@@ -246,11 +246,29 @@
     {
       "domain": "sohu.com",
       "first_seen": "2026-12-04",
-      "article_count": 1,
+      "article_count": 2,
       "note": "中国の大手ニュースポータル(搜狐)。業界専門メディア記事の転載が多い。山西省の「以铸代钢」整改問題を報道。"
     }
   ],
   "articles": [
+    {
+      "title": "工業和信息化部、砂型3Dプリンティング用「固化剂(硬化剤)」「硅砂(珪砂)」の機械行業標準JB/T 15612-2026・JB/T 15613-2026を正式施行",
+      "source": "庫周報(南極熊3D打印網系、sohu.com経由)",
+      "published_date": "2026-12-01",
+      "url": "https://m.sohu.com/a/1111261135_120723807",
+      "summary": "中国工業和信息化部が所管し全国鋳造標準化技術委員会が窓口となる機械行業標準「JB/T 15612-2026 鋳造3Dプリント用硬化剤」および「JB/T 15613-2026 鋳造3Dプリント用珪砂」が2026年12月1日付で正式に施行された。両標準は砂型3Dプリンティングに用いる硬化剤・珪砂それぞれの技術指標と検測方法を明確化するもので、材料品質管理の統一と砂型3DP技術の普及に向けた標準面での後押しとなる。",
+      "category": "A",
+      "first_listed_date": "2026-12-12"
+    },
+    {
+      "title": "独鋳造設備大手Künkel-Wagner、破産手続き中の身売りに独・海外から10社が関心表明 ― 外国投資家から正式オファーも",
+      "source": "Foundry-Planet.com",
+      "published_date": "2026-11-26",
+      "url": "https://www.foundry-planet.com/d/kuenkel-wagner-ten-potential-investors-express-interest-new-prospects-for-the-german-foundry-equipment-manufacturer",
+      "summary": "独アルフェルトに本拠を置く鋳造設備大手Künkel-Wagner(2014年より中国・青島のQME傘下、2026年夏に売却されて以降破産手続き中)について、仮破産管財人Tobias Hartwig氏は、ドイツ国内・海外から合計10社(独5社・海外5社で米国・インド企業含む)が買収に基本的な関心を示していると発表した。うち海外投資家1社は既に具体的な買収オファーを提示済みで、別の1社も提案を準備中。インドからの大口受注とブラジルからの新規受注により、少なくとも2027年1月末までは事業継続の資金を確保できる見通しという。",
+      "category": "B",
+      "first_listed_date": "2026-12-12"
+    },
     {
       "title": "英Expromet Technologies Group、鉄系・非鉄系砂型鋳造専業のCerdic Foundriesを買収 ― グループ初の鉄系砂型鋳造能力を獲得",
       "source": "Pressat(プレスリリース配信、Expromet Technologies Group発表)",
