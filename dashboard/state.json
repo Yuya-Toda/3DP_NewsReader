@@ -1,7 +1,13 @@
 {
   "dashboard_url": "https://claude.ai/code/artifact/596d73e0-4bda-4283-979b-1a3f8f0783b6",
-  "last_checked": "2026-12-14T22:03:00Z",
+  "last_checked": "2026-12-15T22:03:00Z",
   "discovered_sources": [
+    {
+      "domain": "ad-hoc-news.de",
+      "first_seen": "2026-12-15",
+      "article_count": 1,
+      "note": "独の株式・企業ニュース速報サイト(Ad-hoc-News.de)。上場企業の適時開示(アドホック公表)・RNS関連ニュースを速報。RHIマグネシタによるベスビウス(Vesuvius、フォセコ親会社)買収のスキーム文書提出期限延長を報道。"
+    },
     {
       "domain": "electrive.com",
       "first_seen": "2026-12-01",
@@ -251,6 +257,24 @@
     }
   ],
   "articles": [
+    {
+      "title": "RHIマグネシタ、ベスビウス(Vesuvius、フォセコ親会社)買収のスキーム文書提出期限を2027年1月15日まで再延長 ― 裁判所の年末年始休廷期間を考慮",
+      "source": "ad-hoc-news.de(独)",
+      "published_date": "2026-12-08",
+      "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/vesuvius-stock-takeover-deadline-extended-to-15-january-2027/70669204",
+      "summary": "11月30日に正式合意したRHIマグネシタによるベスビウス(鋳造用バインダー・耐火物大手フォセコの親会社)買収について、両社は2026年12月8日、Vesuvius株主への「スキーム文書」(買収スキームの裁判所認可手続きに関する説明文書)の公表・発送期限を再延長したと発表した。英国の裁判所が2026年12月22日から2027年1月10日まで休廷となることを理由に、新たな期限は2027年1月15日以前に設定され、英国テイクオーバー・パネルも延長に同意した。RHIマグネシタ株主向けの対応する通知書類も同日付で発送される予定で、買収は英国会社法に基づく裁判所認可スキームの方式で進められる。",
+      "category": "A",
+      "first_listed_date": "2026-12-15"
+    },
+    {
+      "title": "米国鋳鋼協会(SFSA)、第80回全国T&O(Technical & Operating)会議をシカゴで開催 ― 創立125周年、学生インターン成果も表彰",
+      "source": "Steel Founders' Society of America(SFSA、公式)",
+      "published_date": "2026-12-10",
+      "url": "https://cdn.ymaws.com/sfsa.site-ym.com/resource/resmgr/to/to_2026_program.pdf",
+      "summary": "米国の鋳鋼業界団体Steel Founders' Society of America(SFSA)は、2026年12月10〜12日、米シカゴのLoews Hotelで第80回全国Technical & Operating(T&O)会議を開催した。SFSA創立125周年にあたる節目の開催で、12月11日には学生インターンシッププログラムの優秀者表彰も行われた。鋳鋼鋳造業界の技術者・経営層が一堂に会する米国内最大級の技術会議の一つとして、業界の技術動向・人材育成の取り組みを共有する場となった。",
+      "category": "B",
+      "first_listed_date": "2026-12-15"
+    },
     {
       "title": "工業和信息化部、砂型3Dプリンティング用「固化剂(硬化剤)」「硅砂(珪砂)」の機械行業標準JB/T 15612-2026・JB/T 15613-2026を正式施行",
       "source": "庫周報(南極熊3D打印網系、sohu.com経由)",
