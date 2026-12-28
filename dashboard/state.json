@@ -1,6 +1,6 @@
 {
   "dashboard_url": "https://claude.ai/code/artifact/596d73e0-4bda-4283-979b-1a3f8f0783b6",
-  "last_checked": "2026-12-27T22:08:00Z",
+  "last_checked": "2026-12-28T22:08:00Z",
   "discovered_sources": [
     {
       "domain": "zaikei.co.jp",
@@ -290,6 +290,18 @@
       "first_seen": "2026-12-19",
       "article_count": 1,
       "note": "科技日報(中国国家級科学技術専門紙)の公式ニュースサイト。中国第一汽車集団傘下の鋳造会社・一汽鋳造(一汽鋳鍛)による検証センター竣工とマグネシウム合金電駆ハウジング開発を報道。"
+    },
+    {
+      "domain": "themachinemaker.com",
+      "first_seen": "2026-12-28",
+      "article_count": 1,
+      "note": "インドの製造業専門ニュースメディア(The Machine Maker)。インド国内の自動車部品・鋳造・工作機械業界の設備投資や受注動向を報道。Craftsman Automationのコタヴァディ工場フェーズII稼働、PTC Industriesのインド空軍向け航空爆弾開発受注を報道。"
+    },
+    {
+      "domain": "globenewswire.com",
+      "first_seen": "2026-12-28",
+      "article_count": 1,
+      "note": "プレスリリース配信サービス(GlobeNewswire)。市場調査会社による業界レポートのプレスリリースを配信。砂型3Dプリンター世界市場に関する調査レポート(2031年までに1億2,080万ドル規模)を配信。"
     }
   ],
   "articles": [
@@ -301,6 +313,15 @@
       "summary": "東証プライム上場のセイワホールディングス(523A)は2026年12月23日、自動車・産業用潤滑剤メーカーの青木科学研究所(愛知県)の全株式(6,200株)を取得し、完全子会社化したと発表した。青木科学研究所はアルミダイカスト用離型剤「WFRシリーズ」等を手掛け、430℃までの高温に対応する製品を保有する。セイワはEV向けアルミ大型一体成形(ギガキャスト)需要の拡大を見据え、離型剤・表面処理サービスの東海・関東地域顧客への拡販や原材料の共同調達によるコスト削減を狙う。AlCircle等複数の業界メディアも報じた。",
       "category": "B",
       "first_listed_date": "2026-12-26"
+    },
+    {
+      "title": "砂型3Dプリンター世界市場、2031年までに1億2,080万ドル規模に ― アジア太平洋地域とバインダージェット方式が成長牽引",
+      "source": "GlobeNewswire(市場調査レポート配信)",
+      "published_date": "2026-12-23",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3426961/28124/en/global-sand-3d-printers-market-analysis-and-strategic-forecast-report-2026-2031-set-to-reach-us-120-8-million-as-asia-pacific-and-binder-jetting-drive-growth.html",
+      "summary": "市場調査会社による新レポートによると、世界の砂型3Dプリンター市場は2031年までに1億2,080万ドル規模に達すると予測される。地域別ではアジア太平洋地域が2025年時点で世界市場の57.5%を占めて主導し、技術別ではバインダージェット方式が成長をけん引するとされる。鋳造業界におけるパターンレス造型への需要拡大を背景とした市場見通しとして、業界の投資判断材料の一つとなる。",
+      "category": "A",
+      "first_listed_date": "2026-12-28"
     },
     {
       "title": "日本製鉄、山口製鉄所(光)の新スラブ連続鋳造設備「光5CC」が竣工・商業運転開始 ― 投資額約380億円、世界最大級サイズで厚さ150mmのステンレス厚板製品化目指す",
@@ -330,6 +351,15 @@
       "first_listed_date": "2026-12-24"
     },
     {
+      "title": "一汽鋳造(一汽鋳鍛)、検証センターが竣工・試運転開始 ― 中国一汽初のマグネシウム合金電駆ハウジングを開発、アルミ合金比29%軽量化",
+      "source": "科技日報(stdaily.com)",
+      "published_date": "2026-12-15",
+      "url": "https://www.stdaily.com/web/gdxw/2026-12/15/content_629784.html",
+      "summary": "中国第一汽車集団傘下の鋳造会社・一汽鋳造有限公司(一汽鋳鍛)は、研究開発から試験検証・量産までを一貫して行う「検証センター」を竣工させ、試運転を開始したと科技日報・人民網などが報じた。同社は中国一汽として初となるマグネシウム合金製の電駆動ユニット用ハウジングを開発し、各種性能指標を満たしつつ同等のアルミ合金製品比で約29%の軽量化を実現したという。マグネシウム合金は耐熱性・耐食性に課題があり鋳造工程の許容範囲が狭いため、開発チームは高温変形・鋳造信頼性・表面腐食・電位腐食という4つのコアリスクを事前に特定して対応したとされる。",
+      "category": "B",
+      "first_listed_date": "2026-12-19"
+    },
+    {
       "title": "米Form Technologies(Dynacast・Signicast親会社)、欧州のチタン・鋼精密鋳造大手Castingpar Groupの買収に合意 ― 航空宇宙・防衛向け投資鋳造網を欧州で拡大",
       "source": "Metal.com(news.metal.com)",
       "published_date": "2026-12-14",
@@ -337,6 +367,60 @@
       "summary": "精密鋳造大手Dynacast・Signicastの親会社である米Form Technologies(Ares Management系)は2026年12月14日、ベルギー・フランスに拠点を持つ欧州のチタン・鋼製インベストメント鋳造メーカーCastingpar Group(Precimetal・Settas・MPOの3社)を買収する契約を締結したと発表した。買収完了後はSignicast傘下の欧州投資鋳造事業CIREXに編入され、欧州の生産拠点は7カ所に拡大する。Castingparは航空宇宙・防衛向けのEN 9100/AS9100認証・Nadcap認定を保有しており、北米で進めてきたチタン鋳造事業と合わせ欧州・北米にまたがるチタン投資鋳造ネットワークの構築を狙う。買収金額は非公開。",
       "category": "B",
       "first_listed_date": "2026-12-24"
+    },
+    {
+      "title": "愛司凱(AMSKY、300521)、保有する産業投資基金持分を関連企業へ譲渡 ― 投資構造の最適化・資産流動性向上が目的",
+      "source": "巨潮資訊網(cninfo.com.cn、公式開示)",
+      "published_date": "2026-12-11",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-11/1225722034.PDF",
+      "summary": "追跡対象企業である中国の砂型3Dプリンター大手・愛司凱(爱司凯、300521)は2026年12月11日、保有する広州愛凱初心産業投資合伙企業の出資持分(出資額1500万元)を初心厚徳へ譲渡する契約を締結したと公告(編号2026-053)で発表した。譲渡対価は1508.5万元で、投資構造の最適化と資産流動性の向上を目的とするとしている。対象ファンドの2026年9月30日時点の資産総額は約3198万元、負債はゼロだったという。",
+      "category": "A",
+      "first_listed_date": "2026-12-16"
+    },
+    {
+      "title": "インドPTC Industries、インド空軍から1,000kg級航空爆弾の設計・開発発注を受注 ― Make-II制度下で24カ月以内のプロトタイプ開発へ",
+      "source": "The Machine Maker(インド製造業専門メディア)",
+      "published_date": "2026-12-10",
+      "url": "https://themachinemaker.com/news/ptc-industries-receives-iaf-project-sanction-for-development-of-1000-kg-aerial-bomb/",
+      "summary": "精密鋳造大手インドPTC Industries Limitedは2026年12月10日、インド空軍(IAF)から国防省のMake-II制度に基づくプロジェクト認可(Project Sanction Order)を取得したと発表した。1,000kg級航空爆弾一式の設計・開発・プロトタイプ製作を担当し、24カ月以内の完成を目指す。同社は既にDRDO向けに250kg・500kg級爆弾の製造実績があり、エンジニアリング・インテグレーション・認証業務まで含む。受注金額は守秘義務により非公開。精密鋳造技術を持つ同社による防衛分野受注拡大の一例。",
+      "category": "B",
+      "first_listed_date": "2026-12-28"
+    },
+    {
+      "title": "米国鋳鋼協会(SFSA)、第80回全国T&O(Technical & Operating)会議をシカゴで開催 ― 創立125周年、学生インターン成果も表彰",
+      "source": "Steel Founders' Society of America(SFSA、公式)",
+      "published_date": "2026-12-10",
+      "url": "https://cdn.ymaws.com/sfsa.site-ym.com/resource/resmgr/to/to_2026_program.pdf",
+      "summary": "米国の鋳鋼業界団体Steel Founders' Society of America(SFSA)は、2026年12月10〜12日、米シカゴのLoews Hotelで第80回全国Technical & Operating(T&O)会議を開催した。SFSA創立125周年にあたる節目の開催で、12月11日には学生インターンシッププログラムの優秀者表彰も行われた。鋳鋼鋳造業界の技術者・経営層が一堂に会する米国内最大級の技術会議の一つとして、業界の技術動向・人材育成の取り組みを共有する場となった。",
+      "category": "B",
+      "first_listed_date": "2026-12-15"
+    },
+    {
+      "title": "RHIマグネシタ、ベスビウス(Vesuvius、フォセコ親会社)買収のスキーム文書提出期限を2027年1月15日まで再延長 ― 裁判所の年末年始休廷期間を考慮",
+      "source": "ad-hoc-news.de(独)",
+      "published_date": "2026-12-08",
+      "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/vesuvius-stock-takeover-deadline-extended-to-15-january-2027/70669204",
+      "summary": "11月30日に正式合意したRHIマグネシタによるベスビウス(鋳造用バインダー・耐火物大手フォセコの親会社)買収について、両社は2026年12月8日、Vesuvius株主への「スキーム文書」(買収スキームの裁判所認可手続きに関する説明文書)の公表・発送期限を再延長したと発表した。英国の裁判所が2026年12月22日から2027年1月10日まで休廷となることを理由に、新たな期限は2027年1月15日以前に設定され、英国テイクオーバー・パネルも延長に同意した。RHIマグネシタ株主向けの対応する通知書類も同日付で発送される予定で、買収は英国会社法に基づく裁判所認可スキームの方式で進められる。",
+      "category": "A",
+      "first_listed_date": "2026-12-15"
+    },
+    {
+      "title": "独シュヴェービッシュ・グミュントのアルミ鋳物工場Eurotech Guss、出資者候補の撤退により閉鎖へ ― 従業員80人全員が解雇、5年で2度目の経営破綻",
+      "source": "t-online.de",
+      "published_date": "2026-12-04",
+      "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101561116/eurotech-guss-schliesst-80-mitarbeiter-verlieren-ihre-jobs.html",
+      "summary": "独バーデン=ヴュルテンベルク州シュヴェービッシュ・グミュントのアルミ鋳物工場Eurotech Gussは、2026年7月に自主管理手続き(5年間で2度目の経営破綻)を開始して以降投資家を探していたが、最後の候補者が買収から撤退したため工場閉鎖を決定したと複数の独メディア(t-online.de、drweb.de、schwaebische.de)が報じた。既存の受注分の生産を2027年春まで続けた後、従業員80人全員が解雇される見通しで、主要顧客業界の投資減少による稼働率低下とコスト増が背景にあるとされる。",
+      "category": "B",
+      "first_listed_date": "2026-12-05"
+    },
+    {
+      "title": "インドCraftsman Automation、コインバトール近郊コタヴァディ工場でフェーズII商業運転を開始 ― 大型エンジン用鋳物の生産能力を拡大",
+      "source": "The Machine Maker(インド製造業専門メディア)",
+      "published_date": "2026-12-03",
+      "url": "https://themachinemaker.com/news/craftsman-automation-begins-commercial-operations-at-phase-ii-of-kothavadi-manufacturing-facility/",
+      "summary": "インドのCraftsman Automationは2026年12月3日、タミルナードゥ州コインバトール近郊のコタヴァディ工場でフェーズII設備の商業運転を開始したと発表した。同拠点はシリンダーブロック・シリンダーヘッド等の大型エンジン用鋳物を生産し、データセンターの非常用発電機、船舶推進、鉱山・建設機械、農業・産業用オフハイウェイ機器向け需要に対応する。独子会社Craftsman Fronberg Guss GmbHの大型エンジン鋳物に関する知見も活用し、約45km離れたアラスール工場での機械加工と連携して垂直統合型の生産体制を強化する。",
+      "category": "B",
+      "first_listed_date": "2026-12-28"
     },
     {
       "title": "独Breydenグループ傘下の鋳物工場(ウーカーミュンデ)、閉鎖を前倒し ― 261人が解雇、旧東独の老舗鋳物工場が消滅へ",
@@ -357,78 +441,6 @@
       "first_listed_date": "2026-12-21"
     },
     {
-      "title": "一汽鋳造(一汽鋳鍛)、検証センターが竣工・試運転開始 ― 中国一汽初のマグネシウム合金電駆ハウジングを開発、アルミ合金比29%軽量化",
-      "source": "科技日報(stdaily.com)",
-      "published_date": "2026-12-15",
-      "url": "https://www.stdaily.com/web/gdxw/2026-12/15/content_629784.html",
-      "summary": "中国第一汽車集団傘下の鋳造会社・一汽鋳造有限公司(一汽鋳鍛)は、研究開発から試験検証・量産までを一貫して行う「検証センター」を竣工させ、試運転を開始したと科技日報・人民網などが報じた。同社は中国一汽として初となるマグネシウム合金製の電駆動ユニット用ハウジングを開発し、各種性能指標を満たしつつ同等のアルミ合金製品比で約29%の軽量化を実現したという。マグネシウム合金は耐熱性・耐食性に課題があり鋳造工程の許容範囲が狭いため、開発チームは高温変形・鋳造信頼性・表面腐食・電位腐食という4つのコアリスクを事前に特定して対応したとされる。",
-      "category": "B",
-      "first_listed_date": "2026-12-19"
-    },
-    {
-      "title": "愛司凱(AMSKY、300521)、保有する産業投資基金持分を関連企業へ譲渡 ― 投資構造の最適化・資産流動性向上が目的",
-      "source": "巨潮資訊網(cninfo.com.cn、公式開示)",
-      "published_date": "2026-12-11",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-12-11/1225722034.PDF",
-      "summary": "追跡対象企業である中国の砂型3Dプリンター大手・愛司凱(爱司凯、300521)は2026年12月11日、保有する広州愛凱初心産業投資合伙企業の出資持分(出資額1500万元)を初心厚徳へ譲渡する契約を締結したと公告(編号2026-053)で発表した。譲渡対価は1508.5万元で、投資構造の最適化と資産流動性の向上を目的とするとしている。対象ファンドの2026年9月30日時点の資産総額は約3198万元、負債はゼロだったという。",
-      "category": "A",
-      "first_listed_date": "2026-12-16"
-    },
-    {
-      "title": "RHIマグネシタ、ベスビウス(Vesuvius、フォセコ親会社)買収のスキーム文書提出期限を2027年1月15日まで再延長 ― 裁判所の年末年始休廷期間を考慮",
-      "source": "ad-hoc-news.de(独)",
-      "published_date": "2026-12-08",
-      "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/vesuvius-stock-takeover-deadline-extended-to-15-january-2027/70669204",
-      "summary": "11月30日に正式合意したRHIマグネシタによるベスビウス(鋳造用バインダー・耐火物大手フォセコの親会社)買収について、両社は2026年12月8日、Vesuvius株主への「スキーム文書」(買収スキームの裁判所認可手続きに関する説明文書)の公表・発送期限を再延長したと発表した。英国の裁判所が2026年12月22日から2027年1月10日まで休廷となることを理由に、新たな期限は2027年1月15日以前に設定され、英国テイクオーバー・パネルも延長に同意した。RHIマグネシタ株主向けの対応する通知書類も同日付で発送される予定で、買収は英国会社法に基づく裁判所認可スキームの方式で進められる。",
-      "category": "A",
-      "first_listed_date": "2026-12-15"
-    },
-    {
-      "title": "米国鋳鋼協会(SFSA)、第80回全国T&O(Technical & Operating)会議をシカゴで開催 ― 創立125周年、学生インターン成果も表彰",
-      "source": "Steel Founders' Society of America(SFSA、公式)",
-      "published_date": "2026-12-10",
-      "url": "https://cdn.ymaws.com/sfsa.site-ym.com/resource/resmgr/to/to_2026_program.pdf",
-      "summary": "米国の鋳鋼業界団体Steel Founders' Society of America(SFSA)は、2026年12月10〜12日、米シカゴのLoews Hotelで第80回全国Technical & Operating(T&O)会議を開催した。SFSA創立125周年にあたる節目の開催で、12月11日には学生インターンシッププログラムの優秀者表彰も行われた。鋳鋼鋳造業界の技術者・経営層が一堂に会する米国内最大級の技術会議の一つとして、業界の技術動向・人材育成の取り組みを共有する場となった。",
-      "category": "B",
-      "first_listed_date": "2026-12-15"
-    },
-    {
-      "title": "工業和信息化部、砂型3Dプリンティング用「固化剂(硬化剤)」「硅砂(珪砂)」の機械行業標準JB/T 15612-2026・JB/T 15613-2026を正式施行",
-      "source": "庫周報(南極熊3D打印網系、sohu.com経由)",
-      "published_date": "2026-12-01",
-      "url": "https://m.sohu.com/a/1111261135_120723807",
-      "summary": "中国工業和信息化部が所管し全国鋳造標準化技術委員会が窓口となる機械行業標準「JB/T 15612-2026 鋳造3Dプリント用硬化剤」および「JB/T 15613-2026 鋳造3Dプリント用珪砂」が2026年12月1日付で正式に施行された。両標準は砂型3Dプリンティングに用いる硬化剤・珪砂それぞれの技術指標と検測方法を明確化するもので、材料品質管理の統一と砂型3DP技術の普及に向けた標準面での後押しとなる。",
-      "category": "A",
-      "first_listed_date": "2026-12-12"
-    },
-    {
-      "title": "独鋳造設備大手Künkel-Wagner、破産手続き中の身売りに独・海外から10社が関心表明 ― 外国投資家から正式オファーも",
-      "source": "Foundry-Planet.com",
-      "published_date": "2026-11-26",
-      "url": "https://www.foundry-planet.com/d/kuenkel-wagner-ten-potential-investors-express-interest-new-prospects-for-the-german-foundry-equipment-manufacturer",
-      "summary": "独アルフェルトに本拠を置く鋳造設備大手Künkel-Wagner(2014年より中国・青島のQME傘下、2026年夏に売却されて以降破産手続き中)について、仮破産管財人Tobias Hartwig氏は、ドイツ国内・海外から合計10社(独5社・海外5社で米国・インド企業含む)が買収に基本的な関心を示していると発表した。うち海外投資家1社は既に具体的な買収オファーを提示済みで、別の1社も提案を準備中。インドからの大口受注とブラジルからの新規受注により、少なくとも2027年1月末までは事業継続の資金を確保できる見通しという。",
-      "category": "B",
-      "first_listed_date": "2026-12-12"
-    },
-    {
-      "title": "英Expromet Technologies Group、鉄系・非鉄系砂型鋳造専業のCerdic Foundriesを買収 ― グループ初の鉄系砂型鋳造能力を獲得",
-      "source": "Pressat(プレスリリース配信、Expromet Technologies Group発表)",
-      "published_date": "2026-11-26",
-      "url": "https://pressat.co.uk/releases/expromet-technologies-group-expands-ferrous-casting-capabilities-with-acquisition-of-cerdic-foundries-limited-e021bd28cd034e947d7be5382b564fb3/",
-      "summary": "英国の鋳造・精密加工グループExpromet Technologies Groupは、サマセット州チャードを拠点とする鉄系・非鉄系砂型鋳造専業メーカーCerdic Foundries Limitedを買収したと発表した。Cerdicは1970年創業、10万平方フィートの工場を持ち、海洋・防衛・鉄道・建機向けに最大2,000kgの鋳物を手がけ、Lloyd's Register認証を含む鉄系材料の承認を保有する数少ない英国鋳物工場の一つ。既存のHaworth Castings(砂型・重力鋳造)等に続きグループ初の鉄系砂型鋳造能力を獲得し、CerdicはグループのFerrous砂型鋳造のセンター・オブ・エクセレンスとなる予定で、買収金額は非公開。",
-      "category": "B",
-      "first_listed_date": "2026-12-10"
-    },
-    {
-      "title": "米ミルウォーキーの老舗鋳物工場Maynard Steel、裁判所承認の売却で存続へ ― フォンドラック拠点の持株会社傘下に",
-      "source": "BizTimes Milwaukee ほか複数メディア(Urban Milwaukee、Dealroom等)",
-      "published_date": "2026-11-30",
-      "url": "https://biztimes.com/maynard-steel-to-survive-after-sale-to-fond-du-lac-based-holding-company/",
-      "summary": "米ウィスコンシン州ミルウォーキーで119年の歴史を持つ鋳鋼鋳造工場Maynard Steel Casting Companyが、裁判所管理のレシーバーシップ手続きを経て、Joshua Brooks氏の持株会社Dufrane傘下のHooper Street LLC/Maynard Steel LLCに合計470万ドルで売却されることが裁判所に承認されたと複数メディアが報じた。10月には12月4日付での全面閉鎖と従業員77人の解雇を警告するWARN通知が出されていたが、新オーナーは残存従業員65人の雇用維持と事業継続を計画しており、老舗鋳物工場が土壇場で救済された。",
-      "category": "B",
-      "first_listed_date": "2026-12-08"
-    },
-    {
       "title": "米スタートアップRangeview、セコイア・キャピタル主導のシリーズAで4300万ドルを調達 ― 3Dプリント鋳型による超合金鋳造事業を拡大",
       "source": "3D Printing(3dprinting.com)ほか複数メディア(TheNextWeb、Dealroom等)",
       "published_date": "2026-12-02",
@@ -438,13 +450,13 @@
       "first_listed_date": "2026-12-07"
     },
     {
-      "title": "独シュヴェービッシュ・グミュントのアルミ鋳物工場Eurotech Guss、出資者候補の撤退により閉鎖へ ― 従業員80人全員が解雇、5年で2度目の経営破綻",
-      "source": "t-online.de",
-      "published_date": "2026-12-04",
-      "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101561116/eurotech-guss-schliesst-80-mitarbeiter-verlieren-ihre-jobs.html",
-      "summary": "独バーデン=ヴュルテンベルク州シュヴェービッシュ・グミュントのアルミ鋳物工場Eurotech Gussは、2026年7月に自主管理手続き(5年間で2度目の経営破綻)を開始して以降投資家を探していたが、最後の候補者が買収から撤退したため工場閉鎖を決定したと複数の独メディア(t-online.de、drweb.de、schwaebische.de)が報じた。既存の受注分の生産を2027年春まで続けた後、従業員80人全員が解雇される見通しで、主要顧客業界の投資減少による稼働率低下とコスト増が背景にあるとされる。",
-      "category": "B",
-      "first_listed_date": "2026-12-05"
+      "title": "工業和信息化部、砂型3Dプリンティング用「固化剂(硬化剤)」「硅砂(珪砂)」の機械行業標準JB/T 15612-2026・JB/T 15613-2026を正式施行",
+      "source": "庫周報(南極熊3D打印網系、sohu.com経由)",
+      "published_date": "2026-12-01",
+      "url": "https://m.sohu.com/a/1111261135_120723807",
+      "summary": "中国工業和信息化部が所管し全国鋳造標準化技術委員会が窓口となる機械行業標準「JB/T 15612-2026 鋳造3Dプリント用硬化剤」および「JB/T 15613-2026 鋳造3Dプリント用珪砂」が2026年12月1日付で正式に施行された。両標準は砂型3Dプリンティングに用いる硬化剤・珪砂それぞれの技術指標と検測方法を明確化するもので、材料品質管理の統一と砂型3DP技術の普及に向けた標準面での後押しとなる。",
+      "category": "A",
+      "first_listed_date": "2026-12-12"
     },
     {
       "title": "ExOneグローバル・ホールディングス、3Dプリント砂型オーダープラットフォーム「CASTFAST」を買収",
@@ -465,31 +477,13 @@
       "first_listed_date": "2026-12-04"
     },
     {
-      "title": "山西省、「以铸代钢」(鋳造名目での製鋼転用)問題の整改検証結果を公示 ― 違規鋳造高炉を摘発、全省40基を点検",
-      "source": "中国炼铁網等(sohu.com経由の転載)",
-      "published_date": "2026-11-25",
-      "url": "https://m.sohu.com/a/1107164272_122014422",
-      "summary": "山西省工業和信息化庁は第3輪中央生態環境保護督察の整改任務について検証結果を公示した。晋城の洛凯威鋳業が許可規模(380立方メートル)を大幅に超える730立方メートルの高炉を建設し、116万トンの鉄水を違規に製鋼転用していた問題などが摘発され、全省の鋳造高炉40基を点検、5基を重点管理対象に指定するなど再発防止策を講じたとしている。",
+      "title": "米ミルウォーキーの老舗鋳物工場Maynard Steel、裁判所承認の売却で存続へ ― フォンドラック拠点の持株会社傘下に",
+      "source": "BizTimes Milwaukee ほか複数メディア(Urban Milwaukee、Dealroom等)",
+      "published_date": "2026-11-30",
+      "url": "https://biztimes.com/maynard-steel-to-survive-after-sale-to-fond-du-lac-based-holding-company/",
+      "summary": "米ウィスコンシン州ミルウォーキーで119年の歴史を持つ鋳鋼鋳造工場Maynard Steel Casting Companyが、裁判所管理のレシーバーシップ手続きを経て、Joshua Brooks氏の持株会社Dufrane傘下のHooper Street LLC/Maynard Steel LLCに合計470万ドルで売却されることが裁判所に承認されたと複数メディアが報じた。10月には12月4日付での全面閉鎖と従業員77人の解雇を警告するWARN通知が出されていたが、新オーナーは残存従業員65人の雇用維持と事業継続を計画しており、老舗鋳物工場が土壇場で救済された。",
       "category": "B",
-      "first_listed_date": "2026-12-04"
-    },
-    {
-      "title": "フォルクスワーゲン、コスト削減のため大型鋳造センター計画「Gamechanger」を撤回",
-      "source": "electrive.com",
-      "published_date": "2026-11-12",
-      "url": "https://electrive.com/2026/11/12/vw-scraps-gamechanger-manufacturing-project-amid-cost-cutting-drive",
-      "summary": "フォルクスワーゲンは財務状況の悪化を理由に、ヴォルフスブルク本社工場で計画していた大型鋳造センター(ギガキャスティング拠点)を含む生産構想「Gamechanger」を当初計画の形では実施しないと発表した。建設コストは数億ユーロ規模、計画全体では数十億ユーロ規模とされ、労働組合は2024年の労使協定に違反するものだと反発している。次期EV(電動ゴルフ・T-Rocなど)は従来型の製造方式で生産される見通し。",
-      "category": "B",
-      "first_listed_date": "2026-12-01"
-    },
-    {
-      "title": "メキシコDeacero、ラモス・アリスペの新ミニミルで初鋳造ビレットを製造",
-      "source": "SteelOrbis",
-      "published_date": "2026-11-03",
-      "url": "https://www.steelorbis.com/steel-news/latest-news/deacero-casts-first-billet-at-new-ramos-arizpe-steel-mill-in-mexico-1487844.htm",
-      "summary": "メキシコの電炉鋼メーカーDeaceroは、コアウィラ州ラモス・アリスペに新設した6億ドル規模のミニミル(Danieli製電炉・圧延設備、年産100万トンの大型形鋼生産能力)で初の鋳造ビレット製造に成功したと報じられた。既存の第1製鋼工場の電炉を使った立ち上げ方式で、次工程のビームブランク生産に向けたコミッショニングが進んでいる。",
-      "category": "B",
-      "first_listed_date": "2026-12-01"
+      "first_listed_date": "2026-12-08"
     },
     {
       "title": "RHIマグネシタ、ベスビウス(Vesuvius、フォセコ親会社)の買収に正式合意 ― 現金+株式で約13.8億ポンド規模、取締役会推奨・大株主Cevianも支持",
@@ -501,15 +495,6 @@
       "first_listed_date": "2026-11-30"
     },
     {
-      "title": "北京三帝科技(SANDY Technology)、第六届長三角鋳造業高品質創新発展大会(馬鞍山)で3DPTEK-J1200インクジェット式砂型3Dプリンターと3DP砂型鋳造ソリューションを発表",
-      "source": "三帝科技股份有限公司(SANDY Technology、公式サイト)",
-      "published_date": "2026-11-15",
-      "url": "https://www.3dptek.com/en/news/sandikeji3dpshaxingzhuzaozhulizhuzaolyusezhinengshengji",
-      "summary": "追跡対象企業の北京三帝科技(SANDY Technology)は、2026年11月15日に馬鞍山市鋳造協会主催で開催された「馬鞍山市鋳造協会二届二次会員代表大会暨第六届長三角鋳造業高品質創新発展大会」に招かれ、主題報告を行った。同社のインクジェット式砂型3Dプリンター「3DPTEK-J1200」と、装備・材料・工芸・サービスを一体化した3DP砂型鋳造の総合ソリューションを紹介し、長三角地域の鋳造業界関係者に向けて緑色化・智能化・無模化生産の実践事例を共有した。",
-      "category": "A",
-      "first_listed_date": "2026-11-28"
-    },
-    {
       "title": "北京三帝科技(SANDY Technology)、「2026増材制造大会」(四川省瀘州市)に出展 ― 粘結剤噴射(BJ/3DP)技術の総合ソリューションを展示",
       "source": "三帝科技股份有限公司(SANDY Technology、公式サイト)",
       "published_date": "2026-11-27",
@@ -517,6 +502,41 @@
       "summary": "追跡対象企業の北京三帝科技(SANDY Technology)は、2026年11月25〜27日に四川省瀘州市国際会展中心で開催された「2026増材制造大会」(テーマ:「増材啓新 智造未来」)に出展し、粘結剤噴射(BJ/3DP)技術の総合ソリューションとSLM傾斜材料金属技術を展示した。同社は現在1.2m〜4m級の砂型3Dプリンター装備と、アルミ・銅・鋼・鉄・マグネシウム鋳造向け約30種の材料プロセス処方を自社開発しているとしている。",
       "category": "A",
       "first_listed_date": "2026-11-28"
+    },
+    {
+      "title": "独鋳造設備大手Künkel-Wagner、破産手続き中の身売りに独・海外から10社が関心表明 ― 外国投資家から正式オファーも",
+      "source": "Foundry-Planet.com",
+      "published_date": "2026-11-26",
+      "url": "https://www.foundry-planet.com/d/kuenkel-wagner-ten-potential-investors-express-interest-new-prospects-for-the-german-foundry-equipment-manufacturer",
+      "summary": "独アルフェルトに本拠を置く鋳造設備大手Künkel-Wagner(2014年より中国・青島のQME傘下、2026年夏に売却されて以降破産手続き中)について、仮破産管財人Tobias Hartwig氏は、ドイツ国内・海外から合計10社(独5社・海外5社で米国・インド企業含む)が買収に基本的な関心を示していると発表した。うち海外投資家1社は既に具体的な買収オファーを提示済みで、別の1社も提案を準備中。インドからの大口受注とブラジルからの新規受注により、少なくとも2027年1月末までは事業継続の資金を確保できる見通しという。",
+      "category": "B",
+      "first_listed_date": "2026-12-12"
+    },
+    {
+      "title": "英Expromet Technologies Group、鉄系・非鉄系砂型鋳造専業のCerdic Foundriesを買収 ― グループ初の鉄系砂型鋳造能力を獲得",
+      "source": "Pressat(プレスリリース配信、Expromet Technologies Group発表)",
+      "published_date": "2026-11-26",
+      "url": "https://pressat.co.uk/releases/expromet-technologies-group-expands-ferrous-casting-capabilities-with-acquisition-of-cerdic-foundries-limited-e021bd28cd034e947d7be5382b564fb3/",
+      "summary": "英国の鋳造・精密加工グループExpromet Technologies Groupは、サマセット州チャードを拠点とする鉄系・非鉄系砂型鋳造専業メーカーCerdic Foundries Limitedを買収したと発表した。Cerdicは1970年創業、10万平方フィートの工場を持ち、海洋・防衛・鉄道・建機向けに最大2,000kgの鋳物を手がけ、Lloyd's Register認証を含む鉄系材料の承認を保有する数少ない英国鋳物工場の一つ。既存のHaworth Castings(砂型・重力鋳造)等に続きグループ初の鉄系砂型鋳造能力を獲得し、CerdicはグループのFerrous砂型鋳造のセンター・オブ・エクセレンスとなる予定で、買収金額は非公開。",
+      "category": "B",
+      "first_listed_date": "2026-12-10"
+    },
+    {
+      "title": "山西省、「以铸代钢」(鋳造名目での製鋼転用)問題の整改検証結果を公示 ― 違規鋳造高炉を摘発、全省40基を点検",
+      "source": "中国炼铁網等(sohu.com経由の転載)",
+      "published_date": "2026-11-25",
+      "url": "https://m.sohu.com/a/1107164272_122014422",
+      "summary": "山西省工業和信息化庁は第3輪中央生態環境保護督察の整改任務について検証結果を公示した。晋城の洛凯威鋳業が許可規模(380立方メートル)を大幅に超える730立方メートルの高炉を建設し、116万トンの鉄水を違規に製鋼転用していた問題などが摘発され、全省の鋳造高炉40基を点検、5基を重点管理対象に指定するなど再発防止策を講じたとしている。",
+      "category": "B",
+      "first_listed_date": "2026-12-04"
+    },
+    {
+      "title": "RHIマグネシタ、ベスビウス(Vesuvius、フォセコ親会社)買収提案の交渉期限を11月30日まで再延長",
+      "source": "MiningSee",
+      "published_date": "2026-11-24",
+      "url": "https://miningsee.eu/rhi-magnesita-and-vesuvius-extend-talks-as-refractory-industry-consolidation-remains-open-2",
+      "summary": "RHIマグネシタとベスビウス(鋳造用バインダー大手フォセコの親会社)は、買収提案に関する交渉期限を11月24日から11月30日まで再延長したと発表した。独禁法対応に関する規制上の救済措置(資産売却等)については一定の進展があった一方、買収価格などの主要な商業的・財務的条件は依然未確定のままとされる。今回の発表は確定的な買収価格を示すものではなく、RHIマグネシタが最終的に正式オファーを行う保証もない。",
+      "category": "A"
     },
     {
       "title": "峰華卓立(834914、広東峰華卓立科技)、全国中小企業株式譲渡システム(新三板)での挂牌を終止 ― 破産清算手続き継続中",
@@ -528,37 +548,12 @@
       "first_listed_date": "2026-11-28"
     },
     {
-      "title": "RHIマグネシタ、ベスビウス(Vesuvius、フォセコ親会社)買収提案の交渉期限を11月30日まで再延長",
-      "source": "MiningSee",
-      "published_date": "2026-11-24",
-      "url": "https://miningsee.eu/rhi-magnesita-and-vesuvius-extend-talks-as-refractory-industry-consolidation-remains-open-2",
-      "summary": "RHIマグネシタとベスビウス(鋳造用バインダー大手フォセコの親会社)は、買収提案に関する交渉期限を11月24日から11月30日まで再延長したと発表した。独禁法対応に関する規制上の救済措置(資産売却等)については一定の進展があった一方、買収価格などの主要な商業的・財務的条件は依然未確定のままとされる。今回の発表は確定的な買収価格を示すものではなく、RHIマグネシタが最終的に正式オファーを行う保証もない。",
-      "category": "A"
-    },
-    {
-      "title": "ClearFlow Metalworks、米ケンタッキー州に新設のリサイクルアルミ鋳造工場を建設へ ― 2800万ドル投資",
-      "source": "Metal.com",
-      "published_date": "2026-11-06",
-      "url": "https://news.metal.com/newscontent/104209749-clearflow-metalworks-to-build-new-secondary-aluminum-casting-plant-in-kentucky-us",
-      "summary": "米アルミ製造会社ClearFlow Metalworksは、ケンタッキー州ローガン郡ラッセルビルのシェルトン・レーン工業団地に、再生アルミ処理・ビレット生産を手がける新工場を建設すると発表した。投資額は2800万ドルで、第一段階の年間生産能力は約10万トン、新規雇用は50人を予定している。同社にとって米国初の生産拠点となり、ケンタッキー州は最大100万ドル超の税制優遇措置を予備承認した。",
-      "category": "B"
-    },
-    {
       "title": "サージンソンズ、無機系砂型中子3Dプリント技術で軽量アルミ製サブフレーム試作品を完成 ― 英PIVOTプログラムの一環",
       "source": "The Manufacturer",
       "published_date": "2026-11-19",
       "url": "https://www.themanufacturer.com/articles/sarginsons-unveils-world-first-lightweight-aluminium-subframe-prototype/",
       "summary": "英コベントリーの鋳物メーカーSarginsons Industriesは、同社が英国の鋳物工場として初めて導入した無機系砂型中子3Dプリント技術(800万円規模の投資)を用い、軽量アルミ製フロントサブフレームの試作品を完成させたと発表した。政府支援の鋳造軽量化プログラム「PIVOT」(580万ポンド規模)の一環で、従来品より17%軽量な設計をAIと位相最適化で実現したもの。試作品は今後、物理的な耐久試験に進む予定で、リアサブフレームも設計が確定している。",
       "category": "A"
-    },
-    {
-      "title": "米Hadrian、ペンシルベニア州の老舗鋳物工場Kutztown Foundry & Machineを買収 ― 潜水艦向け鋳造部品生産へ3億ドル投資、自動化工場「Factory 6」に",
-      "source": "ManufacturingDive",
-      "published_date": "2026-11-16",
-      "url": "https://www.manufacturingdive.com/news/hadrian-acquiring-kutztown-foundry-machine-f6-upgrade-expand-pennsylvania/874947/",
-      "summary": "国防関連の自動化工場スタートアップである米Hadrianは、創業160年余りの歴史を持つペンシルベニア州の鋳物工場Kutztown Foundry & Machine(Stellex Capital Management傘下のFerroWorksより)を買収したと発表した。同拠点を自動化工場「Factory 6」として再構築するため3億ドルを投じ、コロンビア級・ヴァージニア級潜水艦向け鋳造部品の生産能力を拡大する計画。アラバマ州の既存拠点(Factory 4)に続く取り組みで、米海軍の潜水艦生産ペース向上を支援する狙いがある。",
-      "category": "B",
-      "first_listed_date": "2026-11-22"
     },
     {
       "title": "北京三帝科技(SANDY Technology)、Formnext 2026に出展 ― 粘結剤噴射(BJ/3DP)・傾斜材料金属(SLM)ソリューションを展示、海外30カ国以上への事業拡大を加速",
@@ -570,6 +565,33 @@
       "first_listed_date": "2026-11-20"
     },
     {
+      "title": "米Hadrian、ペンシルベニア州の老舗鋳物工場Kutztown Foundry & Machineを買収 ― 潜水艦向け鋳造部品生産へ3億ドル投資、自動化工場「Factory 6」に",
+      "source": "ManufacturingDive",
+      "published_date": "2026-11-16",
+      "url": "https://www.manufacturingdive.com/news/hadrian-acquiring-kutztown-foundry-machine-f6-upgrade-expand-pennsylvania/874947/",
+      "summary": "国防関連の自動化工場スタートアップである米Hadrianは、創業160年余りの歴史を持つペンシルベニア州の鋳物工場Kutztown Foundry & Machine(Stellex Capital Management傘下のFerroWorksより)を買収したと発表した。同拠点を自動化工場「Factory 6」として再構築するため3億ドルを投じ、コロンビア級・ヴァージニア級潜水艦向け鋳造部品の生産能力を拡大する計画。アラバマ州の既存拠点(Factory 4)に続く取り組みで、米海軍の潜水艦生産ペース向上を支援する狙いがある。",
+      "category": "B",
+      "first_listed_date": "2026-11-22"
+    },
+    {
+      "title": "北京三帝科技(SANDY Technology)、第六届長三角鋳造業高品質創新発展大会(馬鞍山)で3DPTEK-J1200インクジェット式砂型3Dプリンターと3DP砂型鋳造ソリューションを発表",
+      "source": "三帝科技股份有限公司(SANDY Technology、公式サイト)",
+      "published_date": "2026-11-15",
+      "url": "https://www.3dptek.com/en/news/sandikeji3dpshaxingzhuzaozhulizhuzaolyusezhinengshengji",
+      "summary": "追跡対象企業の北京三帝科技(SANDY Technology)は、2026年11月15日に馬鞍山市鋳造協会主催で開催された「馬鞍山市鋳造協会二届二次会員代表大会暨第六届長三角鋳造業高品質創新発展大会」に招かれ、主題報告を行った。同社のインクジェット式砂型3Dプリンター「3DPTEK-J1200」と、装備・材料・工芸・サービスを一体化した3DP砂型鋳造の総合ソリューションを紹介し、長三角地域の鋳造業界関係者に向けて緑色化・智能化・無模化生産の実践事例を共有した。",
+      "category": "A",
+      "first_listed_date": "2026-11-28"
+    },
+    {
+      "title": "フォルクスワーゲン、コスト削減のため大型鋳造センター計画「Gamechanger」を撤回",
+      "source": "electrive.com",
+      "published_date": "2026-11-12",
+      "url": "https://electrive.com/2026/11/12/vw-scraps-gamechanger-manufacturing-project-amid-cost-cutting-drive",
+      "summary": "フォルクスワーゲンは財務状況の悪化を理由に、ヴォルフスブルク本社工場で計画していた大型鋳造センター(ギガキャスティング拠点)を含む生産構想「Gamechanger」を当初計画の形では実施しないと発表した。建設コストは数億ユーロ規模、計画全体では数十億ユーロ規模とされ、労働組合は2024年の労使協定に違反するものだと反発している。次期EV(電動ゴルフ・T-Rocなど)は従来型の製造方式で生産される見通し。",
+      "category": "B",
+      "first_listed_date": "2026-12-01"
+    },
+    {
       "title": "英Doncasters、SeaCastが保有する航空宇宙鋳造JV「Montana Precision Products」の50%株式を取得 ― GEエアロスペース子会社Unisonの新たな合弁パートナーに",
       "source": "Janes Capital Partners(プレスリリース、briefglance.com経由)",
       "published_date": "2026-11-12",
@@ -577,24 +599,6 @@
       "summary": "航空宇宙向け精密鋳造大手の英Doncasters(DPC Holdings PLC)は、米シアトルのSeaCast LLCが保有していた合弁会社Montana Precision Products(MPP、米モンタナ州ビュート)の50%株式を取得したと発表された。MPPはGEエアロスペース子会社Unison Industriesとの2013年設立の合弁事業で、小型構造鋳物や航空機エンジン向けチューブ・ダクト部品を手がける従業員約200人の拠点。買収によりDoncastersがUnisonの新たな50/50合弁パートナーとなり、SeaCastは14年間続いた同事業から退くことになった。取引額は一部報道で約7300万ドルとされるが、未確認情報であることに留意が必要。",
       "category": "B",
       "first_listed_date": "2026-11-20"
-    },
-    {
-      "title": "Vesuvius(フォセコ親会社)、秋季トレーディングアップデートを発表 ― 2026年通期利益は前年比ほぼ横ばい見通し、鋳造部門は増収増益",
-      "source": "Hargreaves Lansdown(hl.co.uk)",
-      "published_date": "2026-11-05",
-      "url": "https://www.hl.co.uk/shares/stock-market-news/company--news/vesuvius-expects-flat-profits-as-refractories-business-remains-under-pressure",
-      "summary": "鋳造用バインダー・耐火物大手ベスビウス(Vesuvius、フォセコ親会社)は2026年11月5日、秋季トレーディングアップデートを発表した。2026年通期のトレーディング利益は、定額為替レートベースで2025年実績(為替再換算後147.2百万ポンド)とほぼ横ばいの見通し。フローコントロール部門と鋳造(Foundry)部門は前年同期を上回る増収増益だったが、先進耐火物部門が引き続き圧迫要因となっている。なお、RHIマグネシタによる買収提案については、正式オファーの期限が2026年11月24日に設定されている。",
-      "category": "A",
-      "first_listed_date": "2026-11-19"
-    },
-    {
-      "title": "愛司凱(AMSKY)製砂型3Dプリンター、韓国でPrinStarが独占販売 ― 「金属産業大展2026」に出展、国内導入3台・追加2台予定",
-      "source": "産業日報(韓国、kidd.co.kr)",
-      "published_date": "2026-10-30",
-      "url": "https://kidd.co.kr/news/247930",
-      "summary": "韓国の産業専門紙「産業日報」(kidd.co.kr)によると、中国の追跡対象企業・愛司凱(Amsky Technology)製の砂型3Dプリンターを韓国で独占輸入・販売・保守するプリンスタ(PrinStar)は、2026年10月28〜30日に京畿道高陽市のKINTEXで開催された「金属産業大展2026」に、同社製プリンターで出力した鋳造用砂型を出展したと報じられた。同社の砂型3Dプリンターは現在韓国国内に3台が導入・稼働しており、さらに2台の追加設置が予定されているという。木型製作工程を省略でき、造形開始から鋳込み・冷却を経た試作品確認までを約1週間で完了できる点を強みとして紹介している。",
-      "category": "A",
-      "first_listed_date": "2026-11-18"
     },
     {
       "title": "経済産業省、化学品・鋳造品など老朽化した民間生産設備の国有化制度を検討 ― 経済安全保障の行動計画に明記へ",
@@ -615,15 +619,6 @@
       "first_listed_date": "2026-11-13"
     },
     {
-      "title": "北京三帝科技(SANDY Technology)、特変電工(TBEA)と戦略的提携 ― 「3D打印+铸造」で高圧電気機器の複雑部品開発へ",
-      "source": "北京顺义官微(国家中小企业发展促进中心サイト経由、ncsti.gov.cn)",
-      "published_date": "2026-11-09",
-      "url": "https://www.ncsti.gov.cn/kjdt/yqdy/yqdt/202611/t20261109_262173.html",
-      "summary": "北京市順義区の国家級専精特新「小巨人」企業で工信部増材制造典型応用場景供応商にも選定されている三帝科技(SANDY Technology、追跡対象企業「北京三帝」)は、地元メディアの取材に対し、董事長の宗貴升氏が、中国の送変電設備大手・特変電工(TBEA)と今年戦略的提携を結び、「3D打印+铸造」技術を高圧電器の複雑部品開発に応用していく方針を明らかにしたと報じられた。同社はAIチップ向け放熱新材料分野への展開も進めているとされ、順義区の産業集積(高丽営鎮)への上下游プロジェクト誘致にも言及した。",
-      "category": "A",
-      "first_listed_date": "2026-11-12"
-    },
-    {
       "title": "MIT発スタートアップFabri、3Dプリントパターンでインベストメント鋳造を高速化 ― ロッキード・マーティン等と提携、米国内鋳造業の復活目指す",
       "source": "MIT News(news.mit.edu)",
       "published_date": "2026-11-10",
@@ -642,6 +637,50 @@
       "first_listed_date": "2026-11-10"
     },
     {
+      "title": "北京三帝科技(SANDY Technology)、特変電工(TBEA)と戦略的提携 ― 「3D打印+铸造」で高圧電気機器の複雑部品開発へ",
+      "source": "北京顺义官微(国家中小企业发展促进中心サイト経由、ncsti.gov.cn)",
+      "published_date": "2026-11-09",
+      "url": "https://www.ncsti.gov.cn/kjdt/yqdy/yqdt/202611/t20261109_262173.html",
+      "summary": "北京市順義区の国家級専精特新「小巨人」企業で工信部増材制造典型応用場景供応商にも選定されている三帝科技(SANDY Technology、追跡対象企業「北京三帝」)は、地元メディアの取材に対し、董事長の宗貴升氏が、中国の送変電設備大手・特変電工(TBEA)と今年戦略的提携を結び、「3D打印+铸造」技術を高圧電器の複雑部品開発に応用していく方針を明らかにしたと報じられた。同社はAIチップ向け放熱新材料分野への展開も進めているとされ、順義区の産業集積(高丽営鎮)への上下游プロジェクト誘致にも言及した。",
+      "category": "A",
+      "first_listed_date": "2026-11-12"
+    },
+    {
+      "title": "ClearFlow Metalworks、米ケンタッキー州に新設のリサイクルアルミ鋳造工場を建設へ ― 2800万ドル投資",
+      "source": "Metal.com",
+      "published_date": "2026-11-06",
+      "url": "https://news.metal.com/newscontent/104209749-clearflow-metalworks-to-build-new-secondary-aluminum-casting-plant-in-kentucky-us",
+      "summary": "米アルミ製造会社ClearFlow Metalworksは、ケンタッキー州ローガン郡ラッセルビルのシェルトン・レーン工業団地に、再生アルミ処理・ビレット生産を手がける新工場を建設すると発表した。投資額は2800万ドルで、第一段階の年間生産能力は約10万トン、新規雇用は50人を予定している。同社にとって米国初の生産拠点となり、ケンタッキー州は最大100万ドル超の税制優遇措置を予備承認した。",
+      "category": "B"
+    },
+    {
+      "title": "Vesuvius(フォセコ親会社)、秋季トレーディングアップデートを発表 ― 2026年通期利益は前年比ほぼ横ばい見通し、鋳造部門は増収増益",
+      "source": "Hargreaves Lansdown(hl.co.uk)",
+      "published_date": "2026-11-05",
+      "url": "https://www.hl.co.uk/shares/stock-market-news/company--news/vesuvius-expects-flat-profits-as-refractories-business-remains-under-pressure",
+      "summary": "鋳造用バインダー・耐火物大手ベスビウス(Vesuvius、フォセコ親会社)は2026年11月5日、秋季トレーディングアップデートを発表した。2026年通期のトレーディング利益は、定額為替レートベースで2025年実績(為替再換算後147.2百万ポンド)とほぼ横ばいの見通し。フローコントロール部門と鋳造(Foundry)部門は前年同期を上回る増収増益だったが、先進耐火物部門が引き続き圧迫要因となっている。なお、RHIマグネシタによる買収提案については、正式オファーの期限が2026年11月24日に設定されている。",
+      "category": "A",
+      "first_listed_date": "2026-11-19"
+    },
+    {
+      "title": "メキシコDeacero、ラモス・アリスペの新ミニミルで初鋳造ビレットを製造",
+      "source": "SteelOrbis",
+      "published_date": "2026-11-03",
+      "url": "https://www.steelorbis.com/steel-news/latest-news/deacero-casts-first-billet-at-new-ramos-arizpe-steel-mill-in-mexico-1487844.htm",
+      "summary": "メキシコの電炉鋼メーカーDeaceroは、コアウィラ州ラモス・アリスペに新設した6億ドル規模のミニミル(Danieli製電炉・圧延設備、年産100万トンの大型形鋼生産能力)で初の鋳造ビレット製造に成功したと報じられた。既存の第1製鋼工場の電炉を使った立ち上げ方式で、次工程のビームブランク生産に向けたコミッショニングが進んでいる。",
+      "category": "B",
+      "first_listed_date": "2026-12-01"
+    },
+    {
+      "title": "愛司凱(AMSKY)製砂型3Dプリンター、韓国でPrinStarが独占販売 ― 「金属産業大展2026」に出展、国内導入3台・追加2台予定",
+      "source": "産業日報(韓国、kidd.co.kr)",
+      "published_date": "2026-10-30",
+      "url": "https://kidd.co.kr/news/247930",
+      "summary": "韓国の産業専門紙「産業日報」(kidd.co.kr)によると、中国の追跡対象企業・愛司凱(Amsky Technology)製の砂型3Dプリンターを韓国で独占輸入・販売・保守するプリンスタ(PrinStar)は、2026年10月28〜30日に京畿道高陽市のKINTEXで開催された「金属産業大展2026」に、同社製プリンターで出力した鋳造用砂型を出展したと報じられた。同社の砂型3Dプリンターは現在韓国国内に3台が導入・稼働しており、さらに2台の追加設置が予定されているという。木型製作工程を省略でき、造形開始から鋳込み・冷却を経た試作品確認までを約1週間で完了できる点を強みとして紹介している。",
+      "category": "A",
+      "first_listed_date": "2026-11-18"
+    },
+    {
       "title": "DMG森精機、ポーランド・プレシェフに新鋳物工場「DMG MORI CASTECH Poland」を新設 ― 年産2万トン体制目指し工作機械用鋳物を欧州域内で生産",
       "source": "MONOist(ITmedia、monoist.itmedia.co.jp)",
       "published_date": "2026-10-30",
@@ -649,24 +688,6 @@
       "summary": "DMG森精機は2026年10月29日、ポーランド中西部プレシェフ市に新会社「DMG MORI CASTECH Poland」を設立し、工作機械用鋳物を生産する新工場を新設すると発表した。既存のDMG MORI Pleszew工場から約2.5km離れた場所に立地し、2026年中に着工、2030年の生産開始を目指す。将来的には年産2万トン規模の生産能力を備え、原材料の再生・回収工程や島根県出雲市のDMG MORIキャステックが持つ鋳造技術も活用し、欧州域内の鋳物生産・供給体制を強化する狙いがある。",
       "category": "B",
       "first_listed_date": "2026-11-05"
-    },
-    {
-      "title": "自動車向け鋳物の需要減少に対応、広島の友鉄工業が「大型機械加工」へのシフトを本格化 ― 5年で大型五面加工機3台を追加、グループ計6台体制で受託一貫生産を強化",
-      "source": "友鉄工業株式会社(公式プレスリリース、PR TIMES経由)",
-      "published_date": "2026-10-23",
-      "url": "https://prtimes.jp/main/html/rd/p/000000003.000191873.html",
-      "summary": "広島市の鋳物メーカー・友鉄工業は、自動車向け鋳物需要の減少を受け、大型機械加工事業へのシフトを本格化すると発表した。直近5年間でグループ内に大型五面加工機を3台(友鉄マシンが2022年導入、友鉄アローが2025年2月導入、友鉄マシンが2026年3月に追加購入)導入し、計6台体制を構築したという。鋳物素材の製造から大型機械加工・工場間輸送までをグループ内で一貫して担う体制を強みとし、大型部品の受託加工事業を強化する方針を示した。",
-      "category": "B",
-      "first_listed_date": "2026-11-04"
-    },
-    {
-      "title": "米国鋳造協会(AFS)、第38回EHS(環境・安全衛生)会議を開催 ― Grede Browntown・Hiler Industries等16拠点の安全・環境実績を表彰",
-      "source": "American Foundry Society(AFS公式)",
-      "published_date": "2026-10-15",
-      "url": "https://www.afsinc.org/news/2026/10/15/safety-and-environmental-achievements-honored-2026-ehs-conference",
-      "summary": "米国鋳造協会(AFS)は、2026年10月6〜8日にケンタッキー州ルイビルで開催した第38回環境・安全衛生(EHS)会議において、米国内16の鋳造拠点の安全・環境実績を表彰したと発表した。Grede Castings(ブラウンタウン工場)は溶解工程での省エネルギー対策、Hiler Industries(ラポート工場)は副産物の有効活用の取り組みで受賞した。",
-      "category": "B",
-      "first_listed_date": "2026-10-31"
     },
     {
       "title": "Vesuvius(フォセコ親会社)、RHIマグネシタによる買収提案の「正式オファー期限」を11月24日まで延長 ― 独禁法対応で「合理的な進展」",
@@ -696,13 +717,13 @@
       "first_seen": "2026-10-28"
     },
     {
-      "title": "ウィスコンシン州の老舗鋳物工場メイナード・スチール、買収交渉不成立で12月閉鎖・77人解雇へ",
-      "url": "https://urbanmilwaukee.com/?p=1004118",
-      "source": "Urban Milwaukee",
-      "published_date": "2026-10-06",
-      "summary": "1907年創業、ミルウォーキー南部の鋳物工場メイナード・スチール・キャスティング(Maynard Steel Casting Company)は、2026年5月に経営破綻(レシーバーシップ)入りした後、事業譲渡先を探していたが交渉が成立せず、10月4日付でWARN法に基づく解雇通知を州に提出した。これにより12月4日付で全77名の従業員が解雇され、同日に健康保険給付も終了する見通し。管財人のDevon Eggert氏は、資産買収・従業員雇用継続に関心を持つ複数の候補者との協議を継続しているとしており、裁判所の承認を条件にさらなる売却の可能性も残されている。",
-      "first_seen": "2026-10-25",
-      "category": "B"
+      "title": "自動車向け鋳物の需要減少に対応、広島の友鉄工業が「大型機械加工」へのシフトを本格化 ― 5年で大型五面加工機3台を追加、グループ計6台体制で受託一貫生産を強化",
+      "source": "友鉄工業株式会社(公式プレスリリース、PR TIMES経由)",
+      "published_date": "2026-10-23",
+      "url": "https://prtimes.jp/main/html/rd/p/000000003.000191873.html",
+      "summary": "広島市の鋳物メーカー・友鉄工業は、自動車向け鋳物需要の減少を受け、大型機械加工事業へのシフトを本格化すると発表した。直近5年間でグループ内に大型五面加工機を3台(友鉄マシンが2022年導入、友鉄アローが2025年2月導入、友鉄マシンが2026年3月に追加購入)導入し、計6台体制を構築したという。鋳物素材の製造から大型機械加工・工場間輸送までをグループ内で一貫して担う体制を強みとし、大型部品の受託加工事業を強化する方針を示した。",
+      "category": "B",
+      "first_listed_date": "2026-11-04"
     },
     {
       "title": "長江材料(001296)、2026年第3四半期決算を発表 ― 子会社の石英砂鉱山が量産達成し原砂供給増でコスト抑制、鋳造材料事業の優位性を強化",
@@ -711,6 +732,15 @@
       "published_date": "2026-10-21",
       "summary": "鋳造用硅砂・覆膜砂および砂型3Dプリンティング向け「3Dプリント砂」を手がける長江材料(深セン証券取引所上場、証券コード001296)は2026年10月21日夜、2026年第3四半期報告を発表した。7〜9月期の営業収入は2.86億元、親会社株主帰属純利益は1988.58万元(非継続性損益除後1744.39万元)で、前3四半期累計では営業収入8.25億元・純利益7464.37万元(1株当たり利益0.51元)となった。子会社の彰武鉱産が運営する石英砂鉱山の第1期プロジェクトが量産を達成し自社原砂の供給が大幅に増加したことで、自社原砂を活用したコスト管理を一段と強化し鋳造材料分野における優位性を固めたとされる。",
       "first_seen": "2026-10-24",
+      "category": "A"
+    },
+    {
+      "title": "米国鋳造協会(AFS)、「2026 Additive Manufacturing for Metalcasting Conference」をミズーリ州セントルイスで開催 ― 砂型3Dプリンティングがテーマ",
+      "url": "https://www.afsinc.org/conferences/2026-additive-manufacturing-conference",
+      "source": "American Foundry Society(AFS公式)",
+      "published_date": "2026-10-20",
+      "summary": "米国鋳造協会(AFS)は2026年10月20・21日、ミズーリ州セントルイスのEmbassy Suites by Hiltonで「2026 Additive Manufacturing (AM) for Metalcasting Conference」を開催した。設計者・鋳造発注者・サプライヤー向けに、DfAM(積層造形に適した設計)、砂型・中子の3Dプリンティング、積層造形によるハードツーリング/治具、ハイブリッド応用などをテーマにセッションが組まれ、Amsted Railのグラニットシティ工場見学も実施された。",
+      "first_seen": "2026-10-23",
       "category": "A"
     },
     {
@@ -723,13 +753,13 @@
       "category": "B"
     },
     {
-      "title": "米国鋳造協会(AFS)、「2026 Additive Manufacturing for Metalcasting Conference」をミズーリ州セントルイスで開催 ― 砂型3Dプリンティングがテーマ",
-      "url": "https://www.afsinc.org/conferences/2026-additive-manufacturing-conference",
+      "title": "米国鋳造協会(AFS)、第38回EHS(環境・安全衛生)会議を開催 ― Grede Browntown・Hiler Industries等16拠点の安全・環境実績を表彰",
       "source": "American Foundry Society(AFS公式)",
-      "published_date": "2026-10-20",
-      "summary": "米国鋳造協会(AFS)は2026年10月20・21日、ミズーリ州セントルイスのEmbassy Suites by Hiltonで「2026 Additive Manufacturing (AM) for Metalcasting Conference」を開催した。設計者・鋳造発注者・サプライヤー向けに、DfAM(積層造形に適した設計)、砂型・中子の3Dプリンティング、積層造形によるハードツーリング/治具、ハイブリッド応用などをテーマにセッションが組まれ、Amsted Railのグラニットシティ工場見学も実施された。",
-      "first_seen": "2026-10-23",
-      "category": "A"
+      "published_date": "2026-10-15",
+      "url": "https://www.afsinc.org/news/2026/10/15/safety-and-environmental-achievements-honored-2026-ehs-conference",
+      "summary": "米国鋳造協会(AFS)は、2026年10月6〜8日にケンタッキー州ルイビルで開催した第38回環境・安全衛生(EHS)会議において、米国内16の鋳造拠点の安全・環境実績を表彰したと発表した。Grede Castings(ブラウンタウン工場)は溶解工程での省エネルギー対策、Hiler Industries(ラポート工場)は副産物の有効活用の取り組みで受賞した。",
+      "category": "B",
+      "first_listed_date": "2026-10-31"
     },
     {
       "title": "インドのSharvaya Metals、Success Electronicsを全株式交換で買収 ― アルミ高圧ダイカスト事業に新規参入",
@@ -738,51 +768,6 @@
       "published_date": "2026-10-14",
       "summary": "インドのアルミ押出・精密加工メーカーSharvaya Metalsは2026年10月14日の取締役会で、アルミ高圧ダイカスト(218トン・418トン機を保有)を手がけるSuccess Electronicsを全株式交換(最大21ラック株、1株144ルピー)で買収すると承認したと報じられた。買収額は最大30.24クロールルピーで、同社初の完全子会社化となる。EV・自動車向けアルミ鋳造部品事業への参入を狙う動きで、鋳造業界への異業種・隣接業種からの事業拡大例として注目される。",
       "first_seen": "2026-10-23",
-      "category": "B"
-    },
-    {
-      "title": "RHIマグネシタ、フォセコ親会社ベスビウス(Vesuvius)買収提案が独禁法審査リスクに直面 ― MLexが指摘、鋼鉄メーカー向け耐熱製品供給で両社重複",
-      "url": "https://www.mlex.com/mlex/articles/2536763",
-      "source": "MLex",
-      "published_date": "2026-10-12",
-      "summary": "鋳造用バインダー・モールド材料大手フォセコ(Foseco、追跡対象企業)の親会社であるベスビウス(Vesuvius plc)に買収提案を行っている耐火物大手RHIマグネシタについて、独占禁止法・規制動向専門メディアのMLexは2026年10月12日、両社が耐熱耐火物の分野で主要な競合関係にあり、鋼鉄メーカー向け耐熱製品供給の重複を理由に独禁法上の審査を受ける可能性があると報じた。RHIマグネシタ側は審査通過に自信を示しているとされるが、正式な買収期限は2026年10月27日に設定されており、承認プロセスの行方はフォセコの経営体制にも影響し得る動きとして注視される。",
-      "first_seen": "2026-10-18",
-      "category": "A"
-    },
-    {
-      "title": "カーライル系Highway Roop Precision Technologies、インドのアルミダイカストメーカーChamundi Die Castを買収 ― 鍛造・機械加工事業にダイカスト能力を追加",
-      "url": "https://www.alcircle.com/news/highway-roop-acquires-chamundi-to-expand-aluminum-die-casting-machining-capabilities-121395",
-      "source": "AlCircle(alcircle.com)",
-      "published_date": "2026-09-29",
-      "summary": "カーライル・グループ系のインド自動車部品メーカーHighway Roop Precision Technologiesは2026年9月29日、カルナータカ州拠点のアルミダイカストメーカーChamundi Die Cast Private Limited(1985年創業)の買収を完了したと発表した。買収金額は非公開。Chamundiは高圧・重力ダイカスト、精密機械加工、粉体塗装等を手がけ、南インドの生産拠点とEV部品の顧客基盤を保有しており、Highway Roopの既存の鍛造・ステアリング/トランスミッション/パワートレイン部品事業にアルミダイカスト能力を加えることで軽量部品のラインアップ拡充を図る。Chamundiの経営陣は買収後も株式を保持し経営に関与する。インド自動車部品業界におけるダイカストメーカー買収事例として、AlCircle、Just-Auto、AutocarPro等複数の業界メディアが報じた。",
-      "first_seen": "2026-10-17",
-      "category": "B"
-    },
-    {
-      "title": "Golden Aluminum・SMS group、連続鋳造技術「Nexcast」の工業規模稼働をALUMINIUM 2026(デュッセルドルフ)で発表",
-      "url": "https://www.alcircle.com/news/golden-aluminum-sms-group-showcase-taking-nexcast-to-industrial-scale-at-aluminium-2026-in-dusseldorf-121492",
-      "source": "AlCircle(alcircle.com)",
-      "published_date": "2026-10-09",
-      "summary": "米Golden Aluminumと独SMS groupは、共同開発したアルミニウム帯板連続鋳造技術「Nexcast」を工業規模で稼働させたと、2026年10月6〜8日にドイツ・デュッセルドルフで開催された展示会「ALUMINIUM 2026」で発表した。同技術は米コロラド州フォートルプトン工場で2025年7月から稼働しており、40年前の旧式ブロック鋳造機を置き換えて36インチ幅の熱間圧延コイルを直接製造できるほか、最大60時間の連続鋳造キャンペーンや高マグネシウム合金(AA5182)への切替対応も実証済み。両社はこれを「40年以上ぶりの鋳造技術における大きな進歩」と位置づけており、コンパクトなミニミルでも高合金の扁平圧延製品を製造できる道を開くものとして注目される。",
-      "first_seen": "2026-10-16",
-      "category": "B"
-    },
-    {
-      "title": "華陽集団(002906、Foryou Corporation)、支配株主から四川九洲投資控股集団(国有)への支配権移転手続きが進行中 ― 10月12日に実際支配者間の一致行動協議継続更新を開示",
-      "url": "https://www.sohu.com/a/1086879269_122121789",
-      "source": "搜狐網(Sohu.com)",
-      "published_date": "2026-10-12",
-      "summary": "自動車電子機器・精密ダイカスト(アルミ・マグネシウム・亜鉛合金)などを手がける華陽集団(002906、Foryou Corporation、広東省恵州市)は、支配株主の恵州華越投資が保有する同社株式約1億4855万株(発行済み株式の28.30%)を、国有企業である四川九洲投資控股集団に譲渡する手続きを進めている。2026年8月21日に株式譲渡契約を締結し支配株主・実際支配者が国有セクターへ移る見通しとなり、株式は8月18〜24日に一時売買停止となった。10月12日には実際支配者間の一致行動協議の継続更新が開示されたが、支配権変更の最終的な完了にはなお重大な不確実性が残るとされる。同社の精密ダイカスト事業はAI基盤設備・ロボティクス分野への展開も進めており、鋳造・ダイカスト業界における大型資本異動事例として注目される。",
-      "first_seen": "2026-10-15",
-      "category": "B"
-    },
-    {
-      "title": "米ArtiFlex Holdings、ブラス(真鍮)鋳物新工場をウィスコンシン州に開設 ― 3億4000万ドル規模の新設プロジェクト、A.Y. McDonald Manufacturing",
-      "url": "https://www.foundrymag.com/issues-and-ideas/news/55409833/new-brass-foundry-opens-in-wisconsin-ay-mcdonald-manufacturing-co",
-      "source": "Foundry Management & Technology(foundrymag.com)",
-      "published_date": "2026-10-06",
-      "summary": "米国の水道・配管用品大手A.Y. McDonald Manufacturing Co.は、ウィスコンシン州ディッキービルに新設した真鍮(ブラス)鋳物工場を開所したと発表した。延床面積約3万3000平方メートル(36万平方フィート)の新工場で、水道・配管・天然ガス輸送向けの真鍮鋳物を生産する。3年間・総額3億4000万ドル規模のプロジェクトの成果で、米国鋳造業界における大型新設投資事例として注目される。",
-      "first_seen": "2026-10-13",
       "category": "B"
     },
     {
@@ -795,12 +780,48 @@
       "category": "B"
     },
     {
-      "title": "ウノミンダ(Uno Minda)、インド国内で総額1415億ルピー規模の段階的設備投資計画を発表 ― ホースル(タミルナド州)のアルミ鋳造能力を162%増強",
-      "url": "https://www.alcircle.com/news/uno-minda-plans-inr-14-15bn-capex-as-aluminium-casting-capacity-jumps-162-121189",
+      "title": "RHIマグネシタ、フォセコ親会社ベスビウス(Vesuvius)買収提案が独禁法審査リスクに直面 ― MLexが指摘、鋼鉄メーカー向け耐熱製品供給で両社重複",
+      "url": "https://www.mlex.com/mlex/articles/2536763",
+      "source": "MLex",
+      "published_date": "2026-10-12",
+      "summary": "鋳造用バインダー・モールド材料大手フォセコ(Foseco、追跡対象企業)の親会社であるベスビウス(Vesuvius plc)に買収提案を行っている耐火物大手RHIマグネシタについて、独占禁止法・規制動向専門メディアのMLexは2026年10月12日、両社が耐熱耐火物の分野で主要な競合関係にあり、鋼鉄メーカー向け耐熱製品供給の重複を理由に独禁法上の審査を受ける可能性があると報じた。RHIマグネシタ側は審査通過に自信を示しているとされるが、正式な買収期限は2026年10月27日に設定されており、承認プロセスの行方はフォセコの経営体制にも影響し得る動きとして注視される。",
+      "first_seen": "2026-10-18",
+      "category": "A"
+    },
+    {
+      "title": "華陽集団(002906、Foryou Corporation)、支配株主から四川九洲投資控股集団(国有)への支配権移転手続きが進行中 ― 10月12日に実際支配者間の一致行動協議継続更新を開示",
+      "url": "https://www.sohu.com/a/1086879269_122121789",
+      "source": "搜狐網(Sohu.com)",
+      "published_date": "2026-10-12",
+      "summary": "自動車電子機器・精密ダイカスト(アルミ・マグネシウム・亜鉛合金)などを手がける華陽集団(002906、Foryou Corporation、広東省恵州市)は、支配株主の恵州華越投資が保有する同社株式約1億4855万株(発行済み株式の28.30%)を、国有企業である四川九洲投資控股集団に譲渡する手続きを進めている。2026年8月21日に株式譲渡契約を締結し支配株主・実際支配者が国有セクターへ移る見通しとなり、株式は8月18〜24日に一時売買停止となった。10月12日には実際支配者間の一致行動協議の継続更新が開示されたが、支配権変更の最終的な完了にはなお重大な不確実性が残るとされる。同社の精密ダイカスト事業はAI基盤設備・ロボティクス分野への展開も進めており、鋳造・ダイカスト業界における大型資本異動事例として注目される。",
+      "first_seen": "2026-10-15",
+      "category": "B"
+    },
+    {
+      "title": "Golden Aluminum・SMS group、連続鋳造技術「Nexcast」の工業規模稼働をALUMINIUM 2026(デュッセルドルフ)で発表",
+      "url": "https://www.alcircle.com/news/golden-aluminum-sms-group-showcase-taking-nexcast-to-industrial-scale-at-aluminium-2026-in-dusseldorf-121492",
       "source": "AlCircle(alcircle.com)",
-      "published_date": "2026-09-15",
-      "summary": "インドの大手自動車部品メーカーUno Mindaは、取締役会決議を経て、鋳造・アルミホイール・成形・内外装/シーリング部品の4事業にわたり総額1415億インドルピー(約1億4750万米ドル)の段階的設備投資計画を発表した。うち約510億ルピーはタミルナド州ホースルのサリー・ロードに新設するグリーンフィールド型アルミ鋳造工場に投じられ、既存拠点の手狭化を受けて拠点統合も行いながら、アルミ鋳造能力を約13,000トンから最大34,000トン(約162%増)へ引き上げる計画で、3年間かけて段階的に建設し2028年度第4四半期に第1フェーズの生産を開始する予定。インド自動車部品業界における鋳造能力の大型増強事例として注目される。",
-      "first_seen": "2026-10-06",
+      "published_date": "2026-10-09",
+      "summary": "米Golden Aluminumと独SMS groupは、共同開発したアルミニウム帯板連続鋳造技術「Nexcast」を工業規模で稼働させたと、2026年10月6〜8日にドイツ・デュッセルドルフで開催された展示会「ALUMINIUM 2026」で発表した。同技術は米コロラド州フォートルプトン工場で2025年7月から稼働しており、40年前の旧式ブロック鋳造機を置き換えて36インチ幅の熱間圧延コイルを直接製造できるほか、最大60時間の連続鋳造キャンペーンや高マグネシウム合金(AA5182)への切替対応も実証済み。両社はこれを「40年以上ぶりの鋳造技術における大きな進歩」と位置づけており、コンパクトなミニミルでも高合金の扁平圧延製品を製造できる道を開くものとして注目される。",
+      "first_seen": "2026-10-16",
+      "category": "B"
+    },
+    {
+      "title": "ウィスコンシン州の老舗鋳物工場メイナード・スチール、買収交渉不成立で12月閉鎖・77人解雇へ",
+      "url": "https://urbanmilwaukee.com/?p=1004118",
+      "source": "Urban Milwaukee",
+      "published_date": "2026-10-06",
+      "summary": "1907年創業、ミルウォーキー南部の鋳物工場メイナード・スチール・キャスティング(Maynard Steel Casting Company)は、2026年5月に経営破綻(レシーバーシップ)入りした後、事業譲渡先を探していたが交渉が成立せず、10月4日付でWARN法に基づく解雇通知を州に提出した。これにより12月4日付で全77名の従業員が解雇され、同日に健康保険給付も終了する見通し。管財人のDevon Eggert氏は、資産買収・従業員雇用継続に関心を持つ複数の候補者との協議を継続しているとしており、裁判所の承認を条件にさらなる売却の可能性も残されている。",
+      "first_seen": "2026-10-25",
+      "category": "B"
+    },
+    {
+      "title": "米ArtiFlex Holdings、ブラス(真鍮)鋳物新工場をウィスコンシン州に開設 ― 3億4000万ドル規模の新設プロジェクト、A.Y. McDonald Manufacturing",
+      "url": "https://www.foundrymag.com/issues-and-ideas/news/55409833/new-brass-foundry-opens-in-wisconsin-ay-mcdonald-manufacturing-co",
+      "source": "Foundry Management & Technology(foundrymag.com)",
+      "published_date": "2026-10-06",
+      "summary": "米国の水道・配管用品大手A.Y. McDonald Manufacturing Co.は、ウィスコンシン州ディッキービルに新設した真鍮(ブラス)鋳物工場を開所したと発表した。延床面積約3万3000平方メートル(36万平方フィート)の新工場で、水道・配管・天然ガス輸送向けの真鍮鋳物を生産する。3年間・総額3億4000万ドル規模のプロジェクトの成果で、米国鋳造業界における大型新設投資事例として注目される。",
+      "first_seen": "2026-10-13",
       "category": "B"
     },
     {
@@ -831,6 +852,15 @@
       "category": "B"
     },
     {
+      "title": "カーライル系Highway Roop Precision Technologies、インドのアルミダイカストメーカーChamundi Die Castを買収 ― 鍛造・機械加工事業にダイカスト能力を追加",
+      "url": "https://www.alcircle.com/news/highway-roop-acquires-chamundi-to-expand-aluminum-die-casting-machining-capabilities-121395",
+      "source": "AlCircle(alcircle.com)",
+      "published_date": "2026-09-29",
+      "summary": "カーライル・グループ系のインド自動車部品メーカーHighway Roop Precision Technologiesは2026年9月29日、カルナータカ州拠点のアルミダイカストメーカーChamundi Die Cast Private Limited(1985年創業)の買収を完了したと発表した。買収金額は非公開。Chamundiは高圧・重力ダイカスト、精密機械加工、粉体塗装等を手がけ、南インドの生産拠点とEV部品の顧客基盤を保有しており、Highway Roopの既存の鍛造・ステアリング/トランスミッション/パワートレイン部品事業にアルミダイカスト能力を加えることで軽量部品のラインアップ拡充を図る。Chamundiの経営陣は買収後も株式を保持し経営に関与する。インド自動車部品業界におけるダイカストメーカー買収事例として、AlCircle、Just-Auto、AutocarPro等複数の業界メディアが報じた。",
+      "first_seen": "2026-10-17",
+      "category": "B"
+    },
+    {
       "title": "RHIマグネシタ、鋳造用バインダー大手フォセコの親会社ベスビウス(Vesuvius)に買収提案 ― 現金・株式交換で約13.7億ポンド、筆頭株主Cevian Capitalも支持",
       "url": "https://www.rhimagnesita.com/rhi-magnesita-notes-possible-offer-discussions-with-vesuvius-plc/",
       "source": "RHIマグネシタ(RHI Magnesita N.V.、公式プレスリリース)",
@@ -840,12 +870,12 @@
       "category": "A"
     },
     {
-      "title": "米ArtiFlex Holdings、テネシー州ジャクソンの遊休ダイカスト工場を買収・再稼働 ― 「ArtiCast Jackson」始動、設備更新に1000万ドル超投資",
-      "url": "https://www.foundrymag.com/issues-and-ideas/news/55408986/idle-diecasting-plant-acquired-will-restart-artiflex",
-      "source": "Foundry Management & Technology(foundrymag.com)",
-      "published_date": "2026-09-15",
-      "summary": "米ミシガン州のArtiFlex Holdingsは、2026年4月に操業を停止していた旧Pace Industries系のテネシー州ジャクソンの高圧ダイカスト工場を買収し、「ArtiCast Jackson」として再稼働させると発表した。設備更新に1000万ドル以上を投資し、2031年までに従業員100人体制を目指すとしており、航空宇宙・防衛・ヒューマノイドロボット・自動車・商用トラックなど幅広い産業向けにダイカスト部品を供給する計画。米国内の遊休鋳造設備が買収・再稼働される事例として注目される。",
-      "first_seen": "2026-10-01",
+      "title": "筑波ダイカスト工業、ベトナムで工場増設へ ― 自動車・産業機械向け受注拡大に対応、2027年春稼働目標",
+      "url": "https://www.japanmetaldaily.com/articles/-/266928",
+      "source": "日刊鉄鋼新聞(Japan Metal Daily)",
+      "published_date": "2026-09-28",
+      "summary": "埼玉県富士見市に本社を置くダイカストメーカーの筑波ダイカスト工業は、ベトナムの生産拠点(現地法人ツクバ・ダイキャスティング・ベトナム)で工場を増設すると発表した。2027年春の稼働開始を目指し、鋳造から加工・塗装までの一貫生産体制を整えるとともに人員体制も増強する。ベトナムでは四輪・二輪自動車や産業機械分野向けの受注が拡大しており、同社は1997年の現地進出以来3拠点体制を築いてきたが、電気自動車(EV)化の進展も追い風にさらなる事業拡大を図る。",
+      "first_seen": "2026-09-28",
       "category": "B"
     },
     {
@@ -858,12 +888,12 @@
       "category": "B"
     },
     {
-      "title": "筑波ダイカスト工業、ベトナムで工場増設へ ― 自動車・産業機械向け受注拡大に対応、2027年春稼働目標",
-      "url": "https://www.japanmetaldaily.com/articles/-/266928",
-      "source": "日刊鉄鋼新聞(Japan Metal Daily)",
-      "published_date": "2026-09-28",
-      "summary": "埼玉県富士見市に本社を置くダイカストメーカーの筑波ダイカスト工業は、ベトナムの生産拠点(現地法人ツクバ・ダイキャスティング・ベトナム)で工場を増設すると発表した。2027年春の稼働開始を目指し、鋳造から加工・塗装までの一貫生産体制を整えるとともに人員体制も増強する。ベトナムでは四輪・二輪自動車や産業機械分野向けの受注が拡大しており、同社は1997年の現地進出以来3拠点体制を築いてきたが、電気自動車(EV)化の進展も追い風にさらなる事業拡大を図る。",
-      "first_seen": "2026-09-28",
+      "title": "鋳造業は電子部品関連で活路 コクネ、ヤマハ発動機向け新工場",
+      "url": "https://www.nikkei.com/article/DGXZQOFD103U90Q6A910C2000000/",
+      "source": "日本経済新聞",
+      "published_date": "2026-09-24",
+      "summary": "鋳物製品加工のコクネ(愛知県西尾市)は、ヤマハ発動機のロボティクス事業所(静岡県浜松市)に隣接する地に、電子部品用鋳物製品の新工場を建設すると発表した。投資額は60億円超で2028年2月の操業開始を予定し、電子部品実装機などの加工・組み立てを担う。同社は2031年12月期までに27年12月期比90億円の売上増(年平均成長率25%)を目指しており、鋳造業界が電子部品関連という高付加価値分野へ展開する新規事業拡大事例として注目される。",
+      "first_seen": "2026-09-24",
       "category": "B"
     },
     {
@@ -874,33 +904,6 @@
       "summary": "追跡対象企業の北京三帝科技(SANDY Technology)は2026年9月23日、安徽省合肥市で開催された「2026世界制造業大会」の芜湖市繁昌区増材製造産業専場発表会において、新型砂型3Dプリンター「3DPTEK-J1200」とBJ(バインダージェット)金属/セラミック一体型ソリューションを発表した。同機は無人運転・7×24時間連続生産に対応し、恒温恒湿環境を必要とせず10〜30℃・湿度30〜85%で安定稼働できるほか、双方向粉体敷設方式による高効率・高精度の両立と旧砂の自動回収・再利用機能を備え、石英砂・セラミック粒等に対応、航空宇宙・自動車・船舶・工作機械向けの低コスト鋳造ソリューションとして位置づけられている。",
       "first_seen": "2026-09-28",
       "category": "A"
-    },
-    {
-      "title": "米鋳鉄鋳物大手Metal Technologies(MTI)、Rochester Metal Products社の買収完了 ― 従業員約350人が加わり北米5鋳物工場体制に拡大",
-      "url": "https://www.foundrymag.com/melt-pour/news/55403314/mti-acquires-rochester-metal-products-metal-technologies-inc",
-      "source": "Foundry Management & Technology(foundrymag.com)",
-      "published_date": "2026-09-01",
-      "summary": "米国インディアナ州オーバーン拠点の鋳鉄鋳物大手Metal Technologies, Inc.(MTI)は2026年9月1日、1937年創業のダクタイル・グレー鋳鉄鋳物メーカーRochester Metal Products(インディアナ州ロチェスター)の買収を完了したと発表した。買収により約350人の熟練従業員とホリゾンタル造型設備・エンジニアリング機能・既存顧客基盤がMTIに加わり、同社は米国・メキシコで従業員2100人超・鋳物工場5拠点・機械加工拠点2拠点を運営する体制となる。買収金額は非公開。米国鋳造業界における同業再編・生産能力拡大事例として、Foundry Management & Technology、Inside INdiana Business、InkFreeNewsなど複数の地元・業界メディアが報じた。",
-      "first_seen": "2026-09-26",
-      "category": "B"
-    },
-    {
-      "title": "トウチュウ、砂型3Dプリンター事業ページを更新 ― 独自人工砂「TMHサンド」で最短7日間の試作対応、光洋精機と業務提携し製造キャパシティ拡大",
-      "url": "https://www.tochu.com/news/2026/09/20260918.html",
-      "source": "株式会社トウチュウ(公式サイト)",
-      "published_date": "2026-09-18",
-      "summary": "鋳物砂・鋳造用バインダー大手のトウチュウ(追跡対象企業)は、砂型3Dプリンター事業のウェブページを更新した。天然珪砂に比べ熱膨張が小さく鋳型割れや寸法誤差が起きにくい独自の人工砂「TMHサンド」を用いることで、低添加バインダーでも高強度な砂型を実現し、図面データから造形・鋳造・検査までを最短7日間で仕上げられる点をアピールしている。同社は清田鋳機とのフラン砂型3DP開発支援事業(共同特許取得)を経て第3世代工法まで技術を発展させ、光洋精機(宮城県大河原町)との業務提携により製造キャパシティの拡大も進めている。",
-      "first_seen": "2026-09-25",
-      "category": "A"
-    },
-    {
-      "title": "鋳造業は電子部品関連で活路 コクネ、ヤマハ発動機向け新工場",
-      "url": "https://www.nikkei.com/article/DGXZQOFD103U90Q6A910C2000000/",
-      "source": "日本経済新聞",
-      "published_date": "2026-09-24",
-      "summary": "鋳物製品加工のコクネ(愛知県西尾市)は、ヤマハ発動機のロボティクス事業所(静岡県浜松市)に隣接する地に、電子部品用鋳物製品の新工場を建設すると発表した。投資額は60億円超で2028年2月の操業開始を予定し、電子部品実装機などの加工・組み立てを担う。同社は2031年12月期までに27年12月期比90億円の売上増(年平均成長率25%)を目指しており、鋳造業界が電子部品関連という高付加価値分野へ展開する新規事業拡大事例として注目される。",
-      "first_seen": "2026-09-24",
-      "category": "B"
     },
     {
       "title": "長江材料(001296)、投資家向け決算説明会を開催 ― 砂型3Dプリンティング用「3Dプリント砂」事業の拡大方針に言及",
@@ -921,15 +924,6 @@
       "category": "A"
     },
     {
-      "title": "インドJaya Hind Industries、2年間で総額600億インドルピー規模の段階的設備投資計画を発表 ― HPDC(高圧ダイカスト)・重力鋳造の生産能力を大幅増強",
-      "url": "https://www.alcircle.com/press-release/jaya-hind-industries-announces-inr-600-crore-phased-investment-plan-over-two-years-across-its-manufacturing-locations-120752",
-      "source": "AlCircle",
-      "published_date": "2026-08-12",
-      "summary": "インドの自動車部品大手Jaya Hind Industriesは2026年8月12日、2026-27年度から2027-28年度にかけて総額600億インドルピー(既発表の200億ルピーに400億ルピーを追加)を投じる段階的設備投資計画を発表した。プネー(アクルディ・ウルセ)およびチェンナイの各拠点で高圧ダイカスト(HPDC)機12台以上(1,200〜3,500トン級)を新設するほか、重力鋳造(GDC)、精密機械加工、熱処理・含浸・粉体塗装などの内製工程も拡張する。自動車部品向け鋳造能力の大型増強事例として注目される。",
-      "first_seen": "2026-09-20",
-      "category": "B"
-    },
-    {
       "title": "愛司凱(AMSKY)、砂型3Dプリンティングのコア技術確立を投資家向けに表明 ― T2500・S2000等5機種で量産販売を実現",
       "url": "https://www.jiemian.com/article/10125057.html",
       "source": "界面新聞(jiemian.com)",
@@ -939,40 +933,31 @@
       "category": "A"
     },
     {
-      "title": "新東工業、鋳造工程可視化ソリューション「SINTO SMART FOUNDRY」の拡販に注力 ― IoTで品質改善・保全効率化を支援",
-      "url": "https://www.japanmetal.com/news-t20260903150617.html",
-      "source": "日刊産業新聞(japanmetal.com)",
-      "published_date": "2026-09-03",
-      "summary": "鋳造・砂処理装置大手の新東工業は、IoTセンシング機器を用いて鋳造製造データを可視化する総合鋳造ソリューション「SINTO SMART FOUNDRY(SSF)」の拡販に注力していると日刊産業新聞が報じた。設備の稼働サイクルタイムを24時間・複数視点で分析してボトルネック工程を発見し生産性向上・予知保全につなげるほか、工程ごとの不良要因を管理し品質のばらつきを抑える「グッドキャスティングシステム」も特徴。同社は「Foundry Tech + Expo 2026」(9月9〜11日、東京ビッグサイト)にも出展し、データ活用による鋳造高度化を提案した。",
-      "first_seen": "2026-09-20",
-      "category": "B"
-    },
-    {
-      "title": "愛司凱(AMSKY、300521)、2026年上半期決算を発表 ― 売上高8415万元(前年比10.58%増)も純損失拡大、3Dプリント事業は5割超の伸び",
-      "url": "https://news.qq.com/rain/a/20260830A03OQY00",
-      "source": "騰訊新聞(news.qq.com)",
-      "published_date": "2026-08-30",
-      "summary": "中国の砂型3Dプリンター大手・愛司凱(爱司凯、300521)は2026年8月29日前後、2026年上半期(1〜6月)決算を発表した。営業収入は前年同期比10.58%増の8415.15万元となった一方、親会社株主に帰属する純利益は同21.41%減の-1606.87万元と赤字が拡大した。3Dプリント設備関連事業の収入は前年同期比53.34%増と大きく伸び売上成長の中核を担ったが、販売費用の増加(同33.50%増)や為替差損の影響で「増収不増利」の状況が続いている。",
-      "first_seen": "2026-09-19",
+      "title": "トウチュウ、砂型3Dプリンター事業ページを更新 ― 独自人工砂「TMHサンド」で最短7日間の試作対応、光洋精機と業務提携し製造キャパシティ拡大",
+      "url": "https://www.tochu.com/news/2026/09/20260918.html",
+      "source": "株式会社トウチュウ(公式サイト)",
+      "published_date": "2026-09-18",
+      "summary": "鋳物砂・鋳造用バインダー大手のトウチュウ(追跡対象企業)は、砂型3Dプリンター事業のウェブページを更新した。天然珪砂に比べ熱膨張が小さく鋳型割れや寸法誤差が起きにくい独自の人工砂「TMHサンド」を用いることで、低添加バインダーでも高強度な砂型を実現し、図面データから造形・鋳造・検査までを最短7日間で仕上げられる点をアピールしている。同社は清田鋳機とのフラン砂型3DP開発支援事業(共同特許取得)を経て第3世代工法まで技術を発展させ、光洋精機(宮城県大河原町)との業務提携により製造キャパシティの拡大も進めている。",
+      "first_seen": "2026-09-25",
       "category": "A"
     },
     {
-      "title": "米鋳鉄鋳物大手Grede、ペンシルベニア州ミードビルの鋳物工場を10月10日付で閉鎖へ ― WARN法通知、従業員約170人に影響",
-      "url": "https://www.foundrymag.com/issues-and-ideas/news/55399346/warn-notice-filed-for-penn-iron-foundry-grede-llc",
+      "title": "ウノミンダ(Uno Minda)、インド国内で総額1415億ルピー規模の段階的設備投資計画を発表 ― ホースル(タミルナド州)のアルミ鋳造能力を162%増強",
+      "url": "https://www.alcircle.com/news/uno-minda-plans-inr-14-15bn-capex-as-aluminium-casting-capacity-jumps-162-121189",
+      "source": "AlCircle(alcircle.com)",
+      "published_date": "2026-09-15",
+      "summary": "インドの大手自動車部品メーカーUno Mindaは、取締役会決議を経て、鋳造・アルミホイール・成形・内外装/シーリング部品の4事業にわたり総額1415億インドルピー(約1億4750万米ドル)の段階的設備投資計画を発表した。うち約510億ルピーはタミルナド州ホースルのサリー・ロードに新設するグリーンフィールド型アルミ鋳造工場に投じられ、既存拠点の手狭化を受けて拠点統合も行いながら、アルミ鋳造能力を約13,000トンから最大34,000トン(約162%増)へ引き上げる計画で、3年間かけて段階的に建設し2028年度第4四半期に第1フェーズの生産を開始する予定。インド自動車部品業界における鋳造能力の大型増強事例として注目される。",
+      "first_seen": "2026-10-06",
+      "category": "B"
+    },
+    {
+      "title": "米ArtiFlex Holdings、テネシー州ジャクソンの遊休ダイカスト工場を買収・再稼働 ― 「ArtiCast Jackson」始動、設備更新に1000万ドル超投資",
+      "url": "https://www.foundrymag.com/issues-and-ideas/news/55408986/idle-diecasting-plant-acquired-will-restart-artiflex",
       "source": "Foundry Management & Technology(foundrymag.com)",
-      "published_date": "2026-08-18",
-      "summary": "米国の大手鋳鉄鋳物メーカーGrede LLCは、ペンシルベニア州ミードビルのダクタイル鋳鉄鋳物工場(旧Neenah Enterprises、2021年8月にGredeが買収)を2026年10月10日付で閉鎖すると、WARN法(労働者調整・再訓練通知法)に基づく通知をペンシルベニア州当局に提出した。閉鎖に伴い機械加工部門を含め約170人の従業員が影響を受ける。同工場は大型トラック・建設機械・鉄道車両・鉱山機械向けのダクタイル鋳鉄およびオーステンパー処理ダクタイル鋳鉄(ADI)鋳物を製造していた。米国鋳造業界における工場閉鎖・雇用縮小の事例として注目される。",
-      "first_seen": "2026-09-19",
+      "published_date": "2026-09-15",
+      "summary": "米ミシガン州のArtiFlex Holdingsは、2026年4月に操業を停止していた旧Pace Industries系のテネシー州ジャクソンの高圧ダイカスト工場を買収し、「ArtiCast Jackson」として再稼働させると発表した。設備更新に1000万ドル以上を投資し、2031年までに従業員100人体制を目指すとしており、航空宇宙・防衛・ヒューマノイドロボット・自動車・商用トラックなど幅広い産業向けにダイカスト部品を供給する計画。米国内の遊休鋳造設備が買収・再稼働される事例として注目される。",
+      "first_seen": "2026-10-01",
       "category": "B"
-    },
-    {
-      "title": "Foseco India(Vesuvius子会社)、インド・メサナのるつぼ製造拠点をVesuvius Indiaから買収 ― 非鉄鋳造事業の強化へ",
-      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN44A1HD:0-foseco-india-to-buy-vesuvius-india-mehsana-facility-for-432-5-million-rupees/",
-      "source": "Reuters(TradingView配信)",
-      "published_date": "2026-08-13",
-      "summary": "鋳造用消耗品大手FOSECOのインド上場子会社Foseco India Limitedは2026年8月13日、親会社Vesuvius Indiaが保有するグジャラート州メサナのるつぼ(クルーシブル)製造拠点を、事業譲渡(スランプセール)方式で4億3250万ルピー(約520万米ドル相当)にて買収すると発表した。同拠点はるつぼ・ストッパー・スリーブなど非鉄金属鋳造向け製品を手がけ、2025暦年の売上高は5億8100万ルピー。買収完了は2026年12月31日を予定しており、Foseco Indiaはるつぼ製造を自社の直接管理下に置くことで非鉄鋳造事業の強化を図る。",
-      "first_seen": "2026-09-18",
-      "category": "A"
     },
     {
       "title": "GM、米インディアナ州ベッドフォード鋳造工場に4000万ドル投資 ― トランスミッション用鋳造品の生産能力拡大",
@@ -981,33 +966,6 @@
       "published_date": "2026-09-10",
       "summary": "ゼネラルモーターズ(GM)は、米インディアナ州ベッドフォードの鋳造工場「Bedford Casting Operations」に4000万ドルを投資すると発表した。投資額のうち約2000万ドルはトランスミッションケース製造用機械6台の改修に、残り約2000万ドルはエンジンブロック生産の支援に充てられる。10速オートマチックトランスミッション向けの生産能力拡大に加え、既存の8速トランスミッションの生産能力も拡張する。新たな生産能力は2027年の稼働開始を見込み、雇用創出は予定していないものの、約600人規模の現行雇用の維持につながるとされる。同工場では2021年以降複数回にわたり大型投資が行われており、GMは2026年に米国内製造網全体で約90億ドルを投資する計画。複数の自動車業界専門メディア(GM Authority、ipm.org等)でも報じられている。",
       "first_seen": "2026-09-16",
-      "category": "B"
-    },
-    {
-      "title": "虹技、姫路の大型鋳物工場に大型門型クレーンを新設 ― 投資額1億円、玉掛け作業の安全性向上とレッカー費削減へ",
-      "url": "https://www.japanmetal.com/news-t20260904150640.html",
-      "source": "日刊産業新聞(japanmetal.com)",
-      "published_date": "2026-09-04",
-      "summary": "自動車用プレス金型鋳物・産業機械用鋳物を手がける虹技(兵庫県姫路市)は、大型鋳物工場に屋外用の大型門型クレーンを新設したと発表した。投資額は約1億円で、2026年9月中に本格稼働する見込み。生産効率の向上に加え、玉掛け作業の安全性向上や外部委託していたクレーン(レッカー)費用の削減にもつながるとしている。",
-      "first_seen": "2026-09-14",
-      "category": "B"
-    },
-    {
-      "title": "インド・コインバトールで国際鋳造見本市「Inter Foundry 2026」開催 ― 独VDMAパビリオン初出展、世界の鋳造業界の中心地としてインドが存在感",
-      "url": "https://www.foundry-planet.com/d/inter-foundry-2026-india-moves-to-the-center-of-the-international-foundry-world",
-      "source": "foundry-planet.com",
-      "published_date": "2026-08-24",
-      "summary": "ダイカスト展「Inter DieCast」と同時開催の国際鋳造見本市「Inter Foundry 2026」が2026年9月10〜12日、インド・コインバトールのCODISSIA見本市会場で開催された。300社超が出展し展示面積は約1.8万平方メートルに達し、初めてとなるドイツVDMAパビリオンや新設の「Castings Zone」、国際会議プログラム、GIFA Nightなどが目玉となった。世界第2位の鋳物生産国であるインド、特に600社超の鋳物工場が集積するコインバトールが国際鋳造業界の中心地としての存在感を強めている事例として紹介された。",
-      "first_seen": "2026-09-14",
-      "category": "B"
-    },
-    {
-      "title": "遼寧省・阜新力達鋼鉄鋳造、単重110トンのHT300製重量工作機械鋳物を製造 ― 100トン超級鋳物で重量・性能の新記録",
-      "url": "https://zhuzaotoutiao.com/xw/html/24464.shtml",
-      "source": "铸造头条(Zhuzao Toutiao)",
-      "published_date": "2026-09-05",
-      "summary": "中国遼寧省の阜新力達鋼鉄鋳造は、ねずみ鋳鉄HT300材質を用いた単重110トンの重量工作機械用鋳物を製造したと、業界メディア铸造头条が2026年9月5日付の業界資訊まとめで報じた。同社は「万トン級超大型ダイカストマシン向け百トン級厚肉断面シリコン固溶強化球状黒鉛鋳鉄鋳物」の実用化で知られる重量鋳物メーカーで、今回の110トン級鋳物は従来の百トン級鋳物からさらに重量・性能面で記録を更新するものとして紹介された。大型工作機械向け鋳物の技術力向上を示す事例として取り上げる。",
-      "first_seen": "2026-09-12",
       "category": "B"
     },
     {
@@ -1047,21 +1005,30 @@
       "category": "B"
     },
     {
-      "title": "国内初の鋳造専門展示会「Foundry Tech + Expo 2026」、9月9日から東京ビッグサイトで開幕",
-      "url": "https://prtimes.jp/main/html/rd/p/000000109.000039004.html",
-      "source": "メッセフランクフルト ジャパン（PR TIMES／主催：日本鋳造協会ほか）",
-      "published_date": "2026-07-31",
-      "summary": "メッセフランクフルト ジャパンと日本鋳造協会は、国内初となる鋳造関連製品・サービス専門の展示会「Foundry Tech + Expo 2026」を2026年9月9日〜11日、東京ビッグサイト南4ホールで開催すると発表した。バインダー・薬剤大手ASK Chemicals(追跡対象企業)を含む130社超が出展し、最新の鋳造技術・設備・DXソリューションを紹介するほか、国内最大級の工業炉・熱技術展「Thermotec 2026」と同時開催される。",
-      "first_seen": "2026-09-08",
+      "title": "遼寧省・阜新力達鋼鉄鋳造、単重110トンのHT300製重量工作機械鋳物を製造 ― 100トン超級鋳物で重量・性能の新記録",
+      "url": "https://zhuzaotoutiao.com/xw/html/24464.shtml",
+      "source": "铸造头条(Zhuzao Toutiao)",
+      "published_date": "2026-09-05",
+      "summary": "中国遼寧省の阜新力達鋼鉄鋳造は、ねずみ鋳鉄HT300材質を用いた単重110トンの重量工作機械用鋳物を製造したと、業界メディア铸造头条が2026年9月5日付の業界資訊まとめで報じた。同社は「万トン級超大型ダイカストマシン向け百トン級厚肉断面シリコン固溶強化球状黒鉛鋳鉄鋳物」の実用化で知られる重量鋳物メーカーで、今回の110トン級鋳物は従来の百トン級鋳物からさらに重量・性能面で記録を更新するものとして紹介された。大型工作機械向け鋳物の技術力向上を示す事例として取り上げる。",
+      "first_seen": "2026-09-12",
       "category": "B"
     },
     {
-      "title": "イーロン・マスク氏のSpaceX、テキサス州バストロップに独自のガスタービン翼鋳造工場を建設 ― AIデータセンター向け電力不足解消へ垂直統合",
-      "url": "https://techcrunch.com/2026/08/30/musks-faster-path-to-more-gas-turbines-comes-with-pollution-problem/",
-      "source": "TechCrunch",
-      "published_date": "2026-08-30",
-      "summary": "SpaceXは、テキサス州バストロップの敷地内にガスタービン用ブレード(動翼)・ベーン(静翼)専用の精密鋳造工場を建設していることが明らかになった。単結晶ニッケル超合金製の高温部品を製造できる鋳造企業は世界に数社しかなく数年単位の受注残を抱える中、イーロン・マスク氏は自社ラプターエンジンで培った鋳造・製造技術を応用し、AIデータセンター向け電力不足解消に必要なガスタービンの立ち上げ期間を最大18カ月短縮できると説明した。TechCrunch・Quartz・Dealroomなど複数の海外メディア、および新浪財経・騰訊新聞など中国メディアも2026年8月30日前後に一斉に報じ、テック大手による精密鋳造業界への異業種参入事例として注目を集めている。",
-      "first_seen": "2026-09-05",
+      "title": "虹技、姫路の大型鋳物工場に大型門型クレーンを新設 ― 投資額1億円、玉掛け作業の安全性向上とレッカー費削減へ",
+      "url": "https://www.japanmetal.com/news-t20260904150640.html",
+      "source": "日刊産業新聞(japanmetal.com)",
+      "published_date": "2026-09-04",
+      "summary": "自動車用プレス金型鋳物・産業機械用鋳物を手がける虹技(兵庫県姫路市)は、大型鋳物工場に屋外用の大型門型クレーンを新設したと発表した。投資額は約1億円で、2026年9月中に本格稼働する見込み。生産効率の向上に加え、玉掛け作業の安全性向上や外部委託していたクレーン(レッカー)費用の削減にもつながるとしている。",
+      "first_seen": "2026-09-14",
+      "category": "B"
+    },
+    {
+      "title": "新東工業、鋳造工程可視化ソリューション「SINTO SMART FOUNDRY」の拡販に注力 ― IoTで品質改善・保全効率化を支援",
+      "url": "https://www.japanmetal.com/news-t20260903150617.html",
+      "source": "日刊産業新聞(japanmetal.com)",
+      "published_date": "2026-09-03",
+      "summary": "鋳造・砂処理装置大手の新東工業は、IoTセンシング機器を用いて鋳造製造データを可視化する総合鋳造ソリューション「SINTO SMART FOUNDRY(SSF)」の拡販に注力していると日刊産業新聞が報じた。設備の稼働サイクルタイムを24時間・複数視点で分析してボトルネック工程を発見し生産性向上・予知保全につなげるほか、工程ごとの不良要因を管理し品質のばらつきを抑える「グッドキャスティングシステム」も特徴。同社は「Foundry Tech + Expo 2026」(9月9〜11日、東京ビッグサイト)にも出展し、データ活用による鋳造高度化を提案した。",
+      "first_seen": "2026-09-20",
       "category": "B"
     },
     {
@@ -1071,6 +1038,15 @@
       "published_date": "2026-09-02",
       "summary": "溶解・鋳造工程で大量の電力・ガスを消費する鋳物メーカーにとって、エネルギー価格高騰がコスト構造を圧迫しており、鋳鉄業界では購入電力費が売上高比10〜20%に達するケースも出ていると報じられた。鋳物メーカーは取引上下請け的立場で利益率が1〜2%程度と薄く、エネルギー・原材料・労務費の価格転嫁は進んでいるものの転嫁率は総じて30〜70%にとどまり、高効率設備導入や溶解炉稼働改善など自助努力だけではコスト増を吸収しきれない企業が増えている実態が示された。",
       "first_seen": "2026-09-04",
+      "category": "B"
+    },
+    {
+      "title": "米鋳鉄鋳物大手Metal Technologies(MTI)、Rochester Metal Products社の買収完了 ― 従業員約350人が加わり北米5鋳物工場体制に拡大",
+      "url": "https://www.foundrymag.com/melt-pour/news/55403314/mti-acquires-rochester-metal-products-metal-technologies-inc",
+      "source": "Foundry Management & Technology(foundrymag.com)",
+      "published_date": "2026-09-01",
+      "summary": "米国インディアナ州オーバーン拠点の鋳鉄鋳物大手Metal Technologies, Inc.(MTI)は2026年9月1日、1937年創業のダクタイル・グレー鋳鉄鋳物メーカーRochester Metal Products(インディアナ州ロチェスター)の買収を完了したと発表した。買収により約350人の熟練従業員とホリゾンタル造型設備・エンジニアリング機能・既存顧客基盤がMTIに加わり、同社は米国・メキシコで従業員2100人超・鋳物工場5拠点・機械加工拠点2拠点を運営する体制となる。買収金額は非公開。米国鋳造業界における同業再編・生産能力拡大事例として、Foundry Management & Technology、Inside INdiana Business、InkFreeNewsなど複数の地元・業界メディアが報じた。",
+      "first_seen": "2026-09-26",
       "category": "B"
     },
     {
@@ -1092,6 +1068,24 @@
       "category": "B"
     },
     {
+      "title": "愛司凱(AMSKY、300521)、2026年上半期決算を発表 ― 売上高8415万元(前年比10.58%増)も純損失拡大、3Dプリント事業は5割超の伸び",
+      "url": "https://news.qq.com/rain/a/20260830A03OQY00",
+      "source": "騰訊新聞(news.qq.com)",
+      "published_date": "2026-08-30",
+      "summary": "中国の砂型3Dプリンター大手・愛司凱(爱司凯、300521)は2026年8月29日前後、2026年上半期(1〜6月)決算を発表した。営業収入は前年同期比10.58%増の8415.15万元となった一方、親会社株主に帰属する純利益は同21.41%減の-1606.87万元と赤字が拡大した。3Dプリント設備関連事業の収入は前年同期比53.34%増と大きく伸び売上成長の中核を担ったが、販売費用の増加(同33.50%増)や為替差損の影響で「増収不増利」の状況が続いている。",
+      "first_seen": "2026-09-19",
+      "category": "A"
+    },
+    {
+      "title": "イーロン・マスク氏のSpaceX、テキサス州バストロップに独自のガスタービン翼鋳造工場を建設 ― AIデータセンター向け電力不足解消へ垂直統合",
+      "url": "https://techcrunch.com/2026/08/30/musks-faster-path-to-more-gas-turbines-comes-with-pollution-problem/",
+      "source": "TechCrunch",
+      "published_date": "2026-08-30",
+      "summary": "SpaceXは、テキサス州バストロップの敷地内にガスタービン用ブレード(動翼)・ベーン(静翼)専用の精密鋳造工場を建設していることが明らかになった。単結晶ニッケル超合金製の高温部品を製造できる鋳造企業は世界に数社しかなく数年単位の受注残を抱える中、イーロン・マスク氏は自社ラプターエンジンで培った鋳造・製造技術を応用し、AIデータセンター向け電力不足解消に必要なガスタービンの立ち上げ期間を最大18カ月短縮できると説明した。TechCrunch・Quartz・Dealroomなど複数の海外メディア、および新浪財経・騰訊新聞など中国メディアも2026年8月30日前後に一斉に報じ、テック大手による精密鋳造業界への異業種参入事例として注目を集めている。",
+      "first_seen": "2026-09-05",
+      "category": "B"
+    },
+    {
       "title": "Arc Impact、防衛産業向け「デジタル鋳造サービス」を発表 ― シミュレーションと砂型3Dプリンティングを融合",
       "url": "https://3dprintingindustry.com/news/arc-impact-debuts-digital-casting-services-for-defense-manufacturers-254156/",
       "source": "3D Printing Industry",
@@ -1110,12 +1104,12 @@
       "category": "B"
     },
     {
-      "title": "サウジアラビアの鋳造会社National Metal Manufacturing and Casting Co.(Maadaniyah)、2026年第2四半期決算を発表 ― 売上高は前年同期比39%減の3918万リヤルも、純損失は540万リヤルから200万リヤルへ縮小",
-      "url": "https://english.mubasher.info/news/4654648/National-Metal-Manufacturing-and-Casting-Co-announces-its-Interim-Financial-results-for-the-Period-Ending-on-2026-06-30-Six-Months-/",
-      "source": "Mubasher Info",
-      "published_date": "2026-08-09",
-      "summary": "サウジアラビアの鋳造会社National Metal Manufacturing and Casting Co.(通称Maadaniyah、タダウル上場コード2220)は、2026年6月30日締めの第2四半期(累計6カ月)決算を発表した。売上高は前年同期の6387万リヤルから3918万リヤルへ約39%減少したものの、純損失は540万リヤルから200万リヤルへと縮小し、1株当たり損失も0.15リヤルから0.06リヤルへ改善した。鋳造業界における中小メーカーの業績動向を示す一例として取り上げる。",
-      "first_seen": "2026-08-29",
+      "title": "インド・コインバトールで国際鋳造見本市「Inter Foundry 2026」開催 ― 独VDMAパビリオン初出展、世界の鋳造業界の中心地としてインドが存在感",
+      "url": "https://www.foundry-planet.com/d/inter-foundry-2026-india-moves-to-the-center-of-the-international-foundry-world",
+      "source": "foundry-planet.com",
+      "published_date": "2026-08-24",
+      "summary": "ダイカスト展「Inter DieCast」と同時開催の国際鋳造見本市「Inter Foundry 2026」が2026年9月10〜12日、インド・コインバトールのCODISSIA見本市会場で開催された。300社超が出展し展示面積は約1.8万平方メートルに達し、初めてとなるドイツVDMAパビリオンや新設の「Castings Zone」、国際会議プログラム、GIFA Nightなどが目玉となった。世界第2位の鋳物生産国であるインド、特に600社超の鋳物工場が集積するコインバトールが国際鋳造業界の中心地としての存在感を強めている事例として紹介された。",
+      "first_seen": "2026-09-14",
       "category": "B"
     },
     {
@@ -1126,15 +1120,6 @@
       "summary": "voxeljet、ボッシュ・レックスロス、フラウンホーファー鋳造・複合材料・加工技術研究所(IGCV)は共同で、大型鋳造用の産業用バインダージェット3Dプリンタ「VX9000」を開発したと発表した。ビルドボリューム9×7×1.8mを実現し、再生砂を用いて10〜60トン級鋳物用の砂型を造形可能で、風力・水力発電タービン、ポンプ、自動車・航空機部品向け大型鋳物への応用を想定している。ボッシュ・レックスロスは8m長のリニア軸を含む駆動システムを供給しており、開発の起源は2021年にGEベルノバ(旧GEリニューアブルエナジー)がフラウンホーファーIGCV・voxeljetと開始した洋上風力タービン向けAdvanced Casting Cellプロジェクトに遡る。",
       "first_seen": "2026-08-28",
       "category": "A"
-    },
-    {
-      "title": "BMWグループ・ランツフート工場、「Automotive Lean Production Award 2026」を受賞 ― 軽金属鋳造・デジタル化・イノベーションを評価",
-      "url": "https://www.foundry-planet.com/d/bmw-group-plant-landshut-receives-automotive-lean-production-award-2026",
-      "source": "foundry-planet.com",
-      "published_date": "2026-08-18",
-      "summary": "BMWグループの完成車部品製造拠点として世界最大規模を誇るランツフート工場(ドイツ)が、「Automotive Lean Production Award 2026」のOEM部品製造部門を受賞した。審査員は同工場の幅広い技術力、製品・工程イノベーションの実績、新技術を迅速かつ低コストで量産へ導入する能力を高く評価した。約3800人の従業員がエンジン・シャシー・構造部品向けの軽金属鋳造品をはじめカーボンファイバー・樹脂部品、電気電子システム、コックピット・内装モジュールなどを製造しており、自動車業界における鋳造・デジタル化・イノベーション融合の代表事例として注目される。",
-      "first_seen": "2026-08-28",
-      "category": "B"
     },
     {
       "title": "コベントリーの鋳物工場Sarginsons Industries、英国初の無機バインダー砂型3Dプリンタに80万ポンド投資 ― voxeljet製VX1000-S IOBを導入",
@@ -1173,20 +1158,29 @@
       "category": "B"
     },
     {
+      "title": "米鋳鉄鋳物大手Grede、ペンシルベニア州ミードビルの鋳物工場を10月10日付で閉鎖へ ― WARN法通知、従業員約170人に影響",
+      "url": "https://www.foundrymag.com/issues-and-ideas/news/55399346/warn-notice-filed-for-penn-iron-foundry-grede-llc",
+      "source": "Foundry Management & Technology(foundrymag.com)",
+      "published_date": "2026-08-18",
+      "summary": "米国の大手鋳鉄鋳物メーカーGrede LLCは、ペンシルベニア州ミードビルのダクタイル鋳鉄鋳物工場(旧Neenah Enterprises、2021年8月にGredeが買収)を2026年10月10日付で閉鎖すると、WARN法(労働者調整・再訓練通知法)に基づく通知をペンシルベニア州当局に提出した。閉鎖に伴い機械加工部門を含め約170人の従業員が影響を受ける。同工場は大型トラック・建設機械・鉄道車両・鉱山機械向けのダクタイル鋳鉄およびオーステンパー処理ダクタイル鋳鉄(ADI)鋳物を製造していた。米国鋳造業界における工場閉鎖・雇用縮小の事例として注目される。",
+      "first_seen": "2026-09-19",
+      "category": "B"
+    },
+    {
+      "title": "BMWグループ・ランツフート工場、「Automotive Lean Production Award 2026」を受賞 ― 軽金属鋳造・デジタル化・イノベーションを評価",
+      "url": "https://www.foundry-planet.com/d/bmw-group-plant-landshut-receives-automotive-lean-production-award-2026",
+      "source": "foundry-planet.com",
+      "published_date": "2026-08-18",
+      "summary": "BMWグループの完成車部品製造拠点として世界最大規模を誇るランツフート工場(ドイツ)が、「Automotive Lean Production Award 2026」のOEM部品製造部門を受賞した。審査員は同工場の幅広い技術力、製品・工程イノベーションの実績、新技術を迅速かつ低コストで量産へ導入する能力を高く評価した。約3800人の従業員がエンジン・シャシー・構造部品向けの軽金属鋳造品をはじめカーボンファイバー・樹脂部品、電気電子システム、コックピット・内装モジュールなどを製造しており、自動車業界における鋳造・デジタル化・イノベーション融合の代表事例として注目される。",
+      "first_seen": "2026-08-28",
+      "category": "B"
+    },
+    {
       "title": "日本鋳造、砂型3D造形で凝固割れ防止の機能性中子を開発 ― 川崎工場の金属粉末知見を活用",
       "url": "https://www.japanmetal.com/news-t20260817150352.html",
       "source": "日刊産業新聞(japanmetal.com)",
       "published_date": "2026-08-17",
       "summary": "日本鋳造は、注湯した鋼が凝固収縮する際に生じる割れなどの欠陥を防止する機能性中子(3D鋳包み材)を、砂型3D造形技術を用いて開発したと発表した。シミュレーションツールで欠陥発生が予測される箇所を特定し、その部位に3Dプリンターで製造した鋳包み材を配置することで欠陥を未然に防ぐ仕組み。同社が川崎工場の金属粉末積層造形(金属3Dプリンター)事業で培った知見を、砂型3D造形による鋳造技術に応用した事例として注目される。",
-      "first_seen": "2026-08-18",
-      "category": "A"
-    },
-    {
-      "title": "ExOneとvoxeljet、単一法人として統合完了 ― ドイツ商業登記簿に登録",
-      "url": "https://www.tctmagazine.com/exone-gmbh-voxeljet-gmbh-now-operating-as-single-legal-entity/",
-      "source": "TCT Magazine",
-      "published_date": "2026-08-13",
-      "summary": "2026年8月13日、ExOne GmbHとvoxeljet GmbHがドイツの商業登記簿上で正式に単一法人として統合されたことが発表された。本社はドイツ・ゲルストホーフェンに置かれ、社名は「ExOne GmbH」として存続する。Anzu Partnersが2025年に両社の資産を個別に取得して以降進めてきた統合プロセスの集大成であり、既存の契約・見積もり・秘密保持契約(NDA)はすべて有効なまま引き継がれる。砂型3Dプリンティング業界の再編が法人レベルでも完了した節目として位置づけられる。",
       "first_seen": "2026-08-18",
       "category": "A"
     },
@@ -1209,12 +1203,102 @@
       "category": "B"
     },
     {
+      "title": "Foseco India(Vesuvius子会社)、インド・メサナのるつぼ製造拠点をVesuvius Indiaから買収 ― 非鉄鋳造事業の強化へ",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN44A1HD:0-foseco-india-to-buy-vesuvius-india-mehsana-facility-for-432-5-million-rupees/",
+      "source": "Reuters(TradingView配信)",
+      "published_date": "2026-08-13",
+      "summary": "鋳造用消耗品大手FOSECOのインド上場子会社Foseco India Limitedは2026年8月13日、親会社Vesuvius Indiaが保有するグジャラート州メサナのるつぼ(クルーシブル)製造拠点を、事業譲渡(スランプセール)方式で4億3250万ルピー(約520万米ドル相当)にて買収すると発表した。同拠点はるつぼ・ストッパー・スリーブなど非鉄金属鋳造向け製品を手がけ、2025暦年の売上高は5億8100万ルピー。買収完了は2026年12月31日を予定しており、Foseco Indiaはるつぼ製造を自社の直接管理下に置くことで非鉄鋳造事業の強化を図る。",
+      "first_seen": "2026-09-18",
+      "category": "A"
+    },
+    {
+      "title": "ExOneとvoxeljet、単一法人として統合完了 ― ドイツ商業登記簿に登録",
+      "url": "https://www.tctmagazine.com/exone-gmbh-voxeljet-gmbh-now-operating-as-single-legal-entity/",
+      "source": "TCT Magazine",
+      "published_date": "2026-08-13",
+      "summary": "2026年8月13日、ExOne GmbHとvoxeljet GmbHがドイツの商業登記簿上で正式に単一法人として統合されたことが発表された。本社はドイツ・ゲルストホーフェンに置かれ、社名は「ExOne GmbH」として存続する。Anzu Partnersが2025年に両社の資産を個別に取得して以降進めてきた統合プロセスの集大成であり、既存の契約・見積もり・秘密保持契約(NDA)はすべて有効なまま引き継がれる。砂型3Dプリンティング業界の再編が法人レベルでも完了した節目として位置づけられる。",
+      "first_seen": "2026-08-18",
+      "category": "A"
+    },
+    {
+      "title": "インドJaya Hind Industries、2年間で総額600億インドルピー規模の段階的設備投資計画を発表 ― HPDC(高圧ダイカスト)・重力鋳造の生産能力を大幅増強",
+      "url": "https://www.alcircle.com/press-release/jaya-hind-industries-announces-inr-600-crore-phased-investment-plan-over-two-years-across-its-manufacturing-locations-120752",
+      "source": "AlCircle",
+      "published_date": "2026-08-12",
+      "summary": "インドの自動車部品大手Jaya Hind Industriesは2026年8月12日、2026-27年度から2027-28年度にかけて総額600億インドルピー(既発表の200億ルピーに400億ルピーを追加)を投じる段階的設備投資計画を発表した。プネー(アクルディ・ウルセ)およびチェンナイの各拠点で高圧ダイカスト(HPDC)機12台以上(1,200〜3,500トン級)を新設するほか、重力鋳造(GDC)、精密機械加工、熱処理・含浸・粉体塗装などの内製工程も拡張する。自動車部品向け鋳造能力の大型増強事例として注目される。",
+      "first_seen": "2026-09-20",
+      "category": "B"
+    },
+    {
+      "title": "2026東北亜国際鋳造及び熱加工展覧会(瀋陽)、スマート製造・3Dプリンティング特設展示区を新設 ― 9月1〜4日開催",
+      "url": "https://www.expochina.cn/expo/100001",
+      "source": "鋳造展覧網(中国鋳造協会主催)",
+      "published_date": "2026-08-12",
+      "summary": "中国鋳造協会主催の「2026東北亜国際鋳造及び熱加工展覧会」が2026年9月1〜4日、瀋陽国際展覧センターで開催される。高性能鋳物・部品展示区、鋳造原材料展示区、鋳造装備・金型・計測機器展示区に加え、スマート製造・3Dプリンティング特設展示区が新設され、砂型3DP関連技術の出展も見込まれる。",
+      "first_seen": "2026-08-12",
+      "category": "A"
+    },
+    {
+      "title": "サウジアラビアの鋳造会社National Metal Manufacturing and Casting Co.(Maadaniyah)、2026年第2四半期決算を発表 ― 売上高は前年同期比39%減の3918万リヤルも、純損失は540万リヤルから200万リヤルへ縮小",
+      "url": "https://english.mubasher.info/news/4654648/National-Metal-Manufacturing-and-Casting-Co-announces-its-Interim-Financial-results-for-the-Period-Ending-on-2026-06-30-Six-Months-/",
+      "source": "Mubasher Info",
+      "published_date": "2026-08-09",
+      "summary": "サウジアラビアの鋳造会社National Metal Manufacturing and Casting Co.(通称Maadaniyah、タダウル上場コード2220)は、2026年6月30日締めの第2四半期(累計6カ月)決算を発表した。売上高は前年同期の6387万リヤルから3918万リヤルへ約39%減少したものの、純損失は540万リヤルから200万リヤルへと縮小し、1株当たり損失も0.15リヤルから0.06リヤルへ改善した。鋳造業界における中小メーカーの業績動向を示す一例として取り上げる。",
+      "first_seen": "2026-08-29",
+      "category": "B"
+    },
+    {
+      "title": "ExOne Sand 3D Printer Brings Industrial Binder Jetting to Small and Mid-Sized Foundries",
+      "url": "https://www.additivemanufacturing.media/products/exone-sand-3d-printer-brings-industrial-binder-jetting-to-small-and-mid-sized-foundries",
+      "source": "Additive Manufacturing (Gardner Business Media)",
+      "published_date": "2026-08-07",
+      "summary": "ExOne(voxeljetと統合したExOne Global Holdings)が、中小規模の鋳造工場やパターンショップ向けに省スペース・低コストの砂型用バインダージェット3Dプリンター「S-Print Pro」を発表した。設置面積12㎡未満で稼働し、主力機S-Maxと同等の精度・再現性を保ちながら導入・運用コストを抑えている。2026年後半からベータパートナー向けに順次出荷を開始する予定。",
+      "first_seen": "2026-08-11",
+      "category": "A"
+    },
+    {
+      "title": "2026 増材制造技术演进与产业观察（2026年 積層造形技術の進化と産業動向）",
+      "url": "https://finance.sina.com.cn/roll/2026-08-05/doc-inimfshi3659095.shtml",
+      "source": "新浪財経（Sina Finance）",
+      "published_date": "2026-08-05",
+      "summary": "中国の積層造形(AM)産業の最新動向をまとめた記事。金属・砂型向けバインダージェット(BJT)技術を、レーザーを使わず高速・低コストで成形できる技術として紹介し、最大成形空間2000Lを実現、大型鋳物用の砂型を金型レスで迅速に量産できる点を指摘している。中国のAM市場全体は過去5年間で年平均成長率約30%と拡大が続いていることにも言及。",
+      "first_seen": "2026-08-11",
+      "category": "A"
+    },
+    {
       "title": "世界の冷芯箱(コールドボックス)鋳造樹脂市場、2026年に72億元規模へ",
       "url": "https://caifuhao.eastmoney.com/news/20260803102945994921840",
       "source": "東方財富網財富号(Eastmoney Caifuhao)",
       "published_date": "2026-08-03",
       "summary": "業界分析によると、世界の冷芯箱(コールドボックス)鋳造樹脂市場規模は2026年に72億元に達する見通しであることが報じられた。自動車鋳造需要の拡大などが市場成長を牽引しているとされ、鋳造用バインダー市場全体の拡大トレンドを示す統計として注目される。",
       "first_seen": "2026-08-16",
+      "category": "B"
+    },
+    {
+      "title": "神戸製鋼所、航空・防衛向けアルミ・マグネ砂型鋳造品の生産能力を強化 ― 砂型3Dプリンタ導入に20.7億円投資",
+      "url": "https://www.japanmetal.com/news-h20260803150197.html",
+      "source": "日刊産業新聞(japanmetal.com)",
+      "published_date": "2026-08-03",
+      "summary": "神戸製鋼所は2026年7月31日、大安製造所アルミ鋳鍛工場(三重県いなべ市)にて、航空機・防衛向けアルミ・マグネシウム砂型鋳造品の生産能力向上を目的とした設備投資を決定したと発表した。砂型3DプリンタやX線CT検査装置を新規導入し、2028年の量産開始を目指す。投資額は約20億7000万円で、経済安全保障推進法に基づく「供給確保計画」に認定され、最大2分の1の助成を受ける。",
+      "first_seen": "2026-08-13",
+      "category": "A"
+    },
+    {
+      "title": "伊藤鋳造鉄工所(茨城)、アルミ部品の岡本合金鋳造所を子会社化 ― 常陽キャピタルパートナーズが仲介",
+      "url": "https://www.nikkei.com/article/DGXZQOCC125E10S6A610C2000000/",
+      "source": "日本経済新聞",
+      "published_date": "2026-08-01",
+      "summary": "鋳物部品メーカーの伊藤鋳造鉄工所(茨城県東海村)は、アルミ鋳造部品を手がける岡本合金鋳造所(同県行方市)を子会社化した。常陽銀行の投資子会社である常陽キャピタルパートナーズ(JCP、水戸市)が仲介し、伊藤鋳造はアルミ鋳造技術を取り込むことで事業領域を拡大する。伊藤鋳造の2026年3月期のグループ売上高は約110億円。",
+      "first_seen": "2026-08-15",
+      "category": "B"
+    },
+    {
+      "title": "国内初の鋳造専門展示会「Foundry Tech + Expo 2026」、9月9日から東京ビッグサイトで開幕",
+      "url": "https://prtimes.jp/main/html/rd/p/000000109.000039004.html",
+      "source": "メッセフランクフルト ジャパン（PR TIMES／主催：日本鋳造協会ほか）",
+      "published_date": "2026-07-31",
+      "summary": "メッセフランクフルト ジャパンと日本鋳造協会は、国内初となる鋳造関連製品・サービス専門の展示会「Foundry Tech + Expo 2026」を2026年9月9日〜11日、東京ビッグサイト南4ホールで開催すると発表した。バインダー・薬剤大手ASK Chemicals(追跡対象企業)を含む130社超が出展し、最新の鋳造技術・設備・DXソリューションを紹介するほか、国内最大級の工業炉・熱技術展「Thermotec 2026」と同時開催される。",
+      "first_seen": "2026-09-08",
       "category": "B"
     },
     {
@@ -1236,6 +1320,24 @@
       "category": "B"
     },
     {
+      "title": "AFS、2026年の鋳物販売高8%増を予測 ― 年央改訂で上方修正",
+      "url": "https://www.afsinc.org/news/2026/07/27/afs-projects-8-percent-casting-sales-growth-2026",
+      "source": "American Foundry Society(米国鋳物協会)",
+      "published_date": "2026-07-27",
+      "summary": "米国鋳物協会(AFS)が年央版「Metalcasting Forecast & Trends」を発表し、2026年の鋳物販売高が前年比8.0%増になると予測、1月時点の4.2%増から上方修正した。2025年の業界売上高は約537億ドルとなり、インフラ投資の継続や資金調達環境の改善を追い風に、回答企業の72%が2026年の景況感を「前向き」と回答している。",
+      "first_seen": "2026-08-11",
+      "category": "B"
+    },
+    {
+      "title": "Thrust Capital Partners、チタン・アルミニウム精密鋳造の航空宇宙・防衛大手ALPHACASTINGを買収",
+      "url": "https://www.newswire.ca/news-releases/thrust-capital-partners-acquires-alphacasting-a-leading-titanium-and-aluminium-aerospace-amp-defense-investment-casting-company-849422258.html",
+      "source": "Newswire.ca(CNW配信、複数業界メディアが転載)",
+      "published_date": "2026-07-15",
+      "summary": "カナダの航空宇宙・防衛特化型プライベートエクイティ企業Thrust Capital Partners(TCP)は、ケベック州のチタン・アルミニウム精密鋳造企業Alphacasting社を買収したと発表した。Alphacastingは1991年創業で、チタン鋳造技術を持つカナダ唯一の鋳物工場として知られ、航空宇宙・防衛向けの高難度鋳造部品を製造している。買収に伴い、GEエアロスペース傘下AP&C社の元COOルイ・マーク・ピナール氏が新CEOに就任する予定で、財務条件は非公開。",
+      "first_seen": "2026-08-14",
+      "category": "B"
+    },
+    {
       "title": "蘇州興業(興業股份)、鋳造用フラン樹脂技術で自硬性砂プロセスを最適化 ― 新規高級鋳造用塗料5種も市場投入",
       "url": "https://caifuhao.eastmoney.com/news/20260709030141625695650",
       "source": "東方財富網財富号(Eastmoney Caifuhao)",
@@ -1251,69 +1353,6 @@
       "published_date": "2026-07-01",
       "summary": "蘇州興業(興業股份、603928)は2026年6月、鋳造用膜材料・特殊分離膜を手がける江蘇科潤膜材料を5.2億元で買収したと報じられた。従来の鋳造樹脂事業に加え、膜材料事業を新たな柱とする多角化を進めており、2026年第1四半期の売上高は前年同期比14.10%増の4.16億元、純利益は3,180.96万元となった。",
       "first_seen": "2026-08-16",
-      "category": "A"
-    },
-    {
-      "title": "伊藤鋳造鉄工所(茨城)、アルミ部品の岡本合金鋳造所を子会社化 ― 常陽キャピタルパートナーズが仲介",
-      "url": "https://www.nikkei.com/article/DGXZQOCC125E10S6A610C2000000/",
-      "source": "日本経済新聞",
-      "published_date": "2026-08-01",
-      "summary": "鋳物部品メーカーの伊藤鋳造鉄工所(茨城県東海村)は、アルミ鋳造部品を手がける岡本合金鋳造所(同県行方市)を子会社化した。常陽銀行の投資子会社である常陽キャピタルパートナーズ(JCP、水戸市)が仲介し、伊藤鋳造はアルミ鋳造技術を取り込むことで事業領域を拡大する。伊藤鋳造の2026年3月期のグループ売上高は約110億円。",
-      "first_seen": "2026-08-15",
-      "category": "B"
-    },
-    {
-      "title": "Thrust Capital Partners、チタン・アルミニウム精密鋳造の航空宇宙・防衛大手ALPHACASTINGを買収",
-      "url": "https://www.newswire.ca/news-releases/thrust-capital-partners-acquires-alphacasting-a-leading-titanium-and-aluminium-aerospace-amp-defense-investment-casting-company-849422258.html",
-      "source": "Newswire.ca(CNW配信、複数業界メディアが転載)",
-      "published_date": "2026-07-15",
-      "summary": "カナダの航空宇宙・防衛特化型プライベートエクイティ企業Thrust Capital Partners(TCP)は、ケベック州のチタン・アルミニウム精密鋳造企業Alphacasting社を買収したと発表した。Alphacastingは1991年創業で、チタン鋳造技術を持つカナダ唯一の鋳物工場として知られ、航空宇宙・防衛向けの高難度鋳造部品を製造している。買収に伴い、GEエアロスペース傘下AP&C社の元COOルイ・マーク・ピナール氏が新CEOに就任する予定で、財務条件は非公開。",
-      "first_seen": "2026-08-14",
-      "category": "B"
-    },
-    {
-      "title": "神戸製鋼所、航空・防衛向けアルミ・マグネ砂型鋳造品の生産能力を強化 ― 砂型3Dプリンタ導入に20.7億円投資",
-      "url": "https://www.japanmetal.com/news-h20260803150197.html",
-      "source": "日刊産業新聞(japanmetal.com)",
-      "published_date": "2026-08-03",
-      "summary": "神戸製鋼所は2026年7月31日、大安製造所アルミ鋳鍛工場(三重県いなべ市)にて、航空機・防衛向けアルミ・マグネシウム砂型鋳造品の生産能力向上を目的とした設備投資を決定したと発表した。砂型3DプリンタやX線CT検査装置を新規導入し、2028年の量産開始を目指す。投資額は約20億7000万円で、経済安全保障推進法に基づく「供給確保計画」に認定され、最大2分の1の助成を受ける。",
-      "first_seen": "2026-08-13",
-      "category": "A"
-    },
-    {
-      "title": "2026東北亜国際鋳造及び熱加工展覧会(瀋陽)、スマート製造・3Dプリンティング特設展示区を新設 ― 9月1〜4日開催",
-      "url": "https://www.expochina.cn/expo/100001",
-      "source": "鋳造展覧網(中国鋳造協会主催)",
-      "published_date": "2026-08-12",
-      "summary": "中国鋳造協会主催の「2026東北亜国際鋳造及び熱加工展覧会」が2026年9月1〜4日、瀋陽国際展覧センターで開催される。高性能鋳物・部品展示区、鋳造原材料展示区、鋳造装備・金型・計測機器展示区に加え、スマート製造・3Dプリンティング特設展示区が新設され、砂型3DP関連技術の出展も見込まれる。",
-      "first_seen": "2026-08-12",
-      "category": "A"
-    },
-    {
-      "title": "AFS、2026年の鋳物販売高8%増を予測 ― 年央改訂で上方修正",
-      "url": "https://www.afsinc.org/news/2026/07/27/afs-projects-8-percent-casting-sales-growth-2026",
-      "source": "American Foundry Society(米国鋳物協会)",
-      "published_date": "2026-07-27",
-      "summary": "米国鋳物協会(AFS)が年央版「Metalcasting Forecast & Trends」を発表し、2026年の鋳物販売高が前年比8.0%増になると予測、1月時点の4.2%増から上方修正した。2025年の業界売上高は約537億ドルとなり、インフラ投資の継続や資金調達環境の改善を追い風に、回答企業の72%が2026年の景況感を「前向き」と回答している。",
-      "first_seen": "2026-08-11",
-      "category": "B"
-    },
-    {
-      "title": "ExOne Sand 3D Printer Brings Industrial Binder Jetting to Small and Mid-Sized Foundries",
-      "url": "https://www.additivemanufacturing.media/products/exone-sand-3d-printer-brings-industrial-binder-jetting-to-small-and-mid-sized-foundries",
-      "source": "Additive Manufacturing (Gardner Business Media)",
-      "published_date": "2026-08-07",
-      "summary": "ExOne(voxeljetと統合したExOne Global Holdings)が、中小規模の鋳造工場やパターンショップ向けに省スペース・低コストの砂型用バインダージェット3Dプリンター「S-Print Pro」を発表した。設置面積12㎡未満で稼働し、主力機S-Maxと同等の精度・再現性を保ちながら導入・運用コストを抑えている。2026年後半からベータパートナー向けに順次出荷を開始する予定。",
-      "first_seen": "2026-08-11",
-      "category": "A"
-    },
-    {
-      "title": "2026 増材制造技术演进与产业观察（2026年 積層造形技術の進化と産業動向）",
-      "url": "https://finance.sina.com.cn/roll/2026-08-05/doc-inimfshi3659095.shtml",
-      "source": "新浪財経（Sina Finance）",
-      "published_date": "2026-08-05",
-      "summary": "中国の積層造形(AM)産業の最新動向をまとめた記事。金属・砂型向けバインダージェット(BJT)技術を、レーザーを使わず高速・低コストで成形できる技術として紹介し、最大成形空間2000Lを実現、大型鋳物用の砂型を金型レスで迅速に量産できる点を指摘している。中国のAM市場全体は過去5年間で年平均成長率約30%と拡大が続いていることにも言及。",
-      "first_seen": "2026-08-11",
       "category": "A"
     }
   ],
